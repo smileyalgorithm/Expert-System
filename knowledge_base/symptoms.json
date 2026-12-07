@@ -1,0 +1,252 @@
+{
+  "rapid_battery_drain": {
+    "category": "Battery & Power",
+    "description": "Battery depletes rapidly within 2-3 hours of normal usage",
+    "keywords": ["battery drain", "battery draining fast", "battery dying quickly", "rapid battery drain", "battery drops fast", "poor battery life", "battery discharge"]
+  },
+  "device_wont_charge": {
+    "category": "Battery & Power",
+    "description": "Device does not charge when plugged into known good charger and cable",
+    "keywords": ["wont charge", "not charging", "wont take charge", "refuses to charge", "charging not working", "does not charge"]
+  },
+  "slow_charging": {
+    "category": "Battery & Power",
+    "description": "Device takes over 4 hours to charge or shows slow charging notification",
+    "keywords": ["slow charging", "charging slowly", "charging very slow", "takes forever to charge", "trickle charging"]
+  },
+  "swollen_battery": {
+    "category": "Battery & Power",
+    "description": "Device screen or rear glass is lifting due to swollen battery pouch",
+    "keywords": ["swollen battery", "battery expanded", "battery bulge", "screen lifting", "back cover popping off", "battery bulging", "puffed battery"]
+  },
+  "device_wont_power_on": {
+    "category": "Battery & Power",
+    "description": "Device completely unresponsive to power button; no display, LED, or vibration",
+    "keywords": ["wont power on", "wont turn on", "dead device", "device dead", "not turning on", "completely unresponsive", "black screen no power"]
+  },
+  "spontaneous_shutdown": {
+    "category": "Battery & Power",
+    "description": "Device suddenly powers off even with 20% to 50% battery remaining",
+    "keywords": ["random shutdown", "shuts down randomly", "turns off unexpectedly", "spontaneous shutdown", "turns off with battery left", "shutting off by itself"]
+  },
+  "screen_flickering": {
+    "category": "Display & Touch",
+    "description": "Display flickers, flashes white/green lines, or brightness oscillates",
+    "keywords": ["screen flickering", "display flickering", "screen blinking", "flickering screen", "flashing display", "green screen lines"]
+  },
+  "touch_unresponsive": {
+    "category": "Display & Touch",
+    "description": "Digitizer does not register finger taps, swipes, or touches",
+    "keywords": ["touch not working", "touch unresponsive", "unresponsive touch", "screen not responding to touch", "touchscreen dead", "digitizer unresponsive"]
+  },
+  "ghost_touch": {
+    "category": "Display & Touch",
+    "description": "Device registers phantom touches and opens apps without user contact",
+    "keywords": ["ghost touch", "phantom touch", "screen tapping itself", "typing on its own", "random touches", "erratic touch"]
+  },
+  "black_screen_with_audio": {
+    "category": "Display & Touch",
+    "description": "Display is completely black but notification sounds, ringers, or vibrations work",
+    "keywords": ["black screen with sound", "screen black but vibrates", "display black with audio", "blank screen but ringtone plays", "no display but phone works"]
+  },
+  "vertical_lines_on_screen": {
+    "category": "Display & Touch",
+    "description": "Permanent green, pink, or white vertical lines appearing on OLED/LCD display",
+    "keywords": ["vertical lines", "green line on screen", "pink line on display", "colored lines on screen", "screen line defect", "vertical stripe on display"]
+  },
+  "screen_burn_in": {
+    "category": "Display & Touch",
+    "description": "Persistent ghost image or keyboard outline permanently visible on AMOLED panel",
+    "keywords": ["screen burn in", "burn in", "ghost image on screen", "permanent shadow on display", "image retention", "oled burn"]
+  },
+  "device_overheating": {
+    "category": "Performance & Thermal",
+    "description": "Chassis or rear panel becomes uncomfortably hot to the touch during light use",
+    "keywords": ["overheating", "device overheating", "phone gets hot", "laptop burning hot", "device extremely warm", "thermal warning", "gets uncomfortably hot"]
+  },
+  "severe_ui_lag": {
+    "category": "Performance & Thermal",
+    "description": "Severe frame drops, stuttering animations, and 3-5 second delays opening apps",
+    "keywords": ["laggy", "severe lag", "sluggish performance", "stuttering", "phone slow", "system freezing", "delayed response", "frame drops"]
+  },
+  "thermal_throttling": {
+    "category": "Performance & Thermal",
+    "description": "CPU/GPU clocks drop drastically after 2 minutes of gaming or video export",
+    "keywords": ["thermal throttling", "performance drops when hot", "throttling", "fps drops after playing", "clock speed throttling"]
+  },
+  "fan_running_loud_constantly": {
+    "category": "Performance & Thermal",
+    "description": "PC or laptop cooling fan spins at maximum RPM constantly even on idle",
+    "keywords": ["fan loud", "fan running constantly", "fan at full speed", "loud fan noise", "spinning loud", "fan screaming"]
+  },
+  "wifi_disconnecting_frequently": {
+    "category": "Connectivity & Networking",
+    "description": "Wi-Fi connection drops every few minutes or fails to obtain IP address",
+    "keywords": ["wifi drops", "wifi disconnecting", "wifi keeps dropping", "unstable wifi", "wifi dropping frequently", "wifi connection lost"]
+  },
+  "bluetooth_pairing_failure": {
+    "category": "Connectivity & Networking",
+    "description": "Unable to discover, connect to, or maintain audio stream with Bluetooth accessories",
+    "keywords": ["bluetooth wont connect", "bluetooth pairing failed", "cant pair bluetooth", "bluetooth dropping", "bluetooth not working"]
+  },
+  "no_cellular_service": {
+    "category": "Connectivity & Networking",
+    "description": "Device displays 'No Service', 'Searching...', or invalid SIM error",
+    "keywords": ["no service", "no cellular", "no signal", "searching for service", "sim not working", "invalid sim", "no mobile network"]
+  },
+  "gps_location_inaccurate": {
+    "category": "Connectivity & Networking",
+    "description": "Navigation apps show location offset by miles or constantly show 'searching for GPS'",
+    "keywords": ["gps inaccurate", "gps not working", "gps drifting", "wrong location", "searching for gps", "maps inaccurate"]
+  },
+  "nfc_payment_failure": {
+    "category": "Connectivity & Networking",
+    "description": "Contactless tap-to-pay (Apple Pay / Google Wallet) fails to register at terminals",
+    "keywords": ["nfc not working", "apple pay failed", "google wallet tap not working", "cant tap to pay", "contactless payment failure"]
+  },
+  "storage_full_warning": {
+    "category": "Storage & Memory",
+    "description": "Persistent 'Storage Almost Full' notification preventing photo capture and app updates",
+    "keywords": ["storage full", "low storage warning", "out of space", "not enough storage", "internal storage full", "memory full warning"]
+  },
+  "corrupted_sd_card": {
+    "category": "Storage & Memory",
+    "description": "MicroSD card shows read-only mode, unrecognized format, or file I/O errors",
+    "keywords": ["sd card corrupted", "sd card unreadable", "corrupted memory card", "sd card read only", "sd card error"]
+  },
+  "slow_app_launch_io_lag": {
+    "category": "Storage & Memory",
+    "description": "Apps take 15-20 seconds to open and gallery thumbnails fail to load due to NAND I/O",
+    "keywords": ["apps open slow", "slow app launch", "slow file loading", "gallery loading slow", "storage lag", "nand slow"]
+  },
+  "ram_management_killing_apps": {
+    "category": "Storage & Memory",
+    "description": "Switching between 2 apps immediately reloads them from scratch; background apps killed",
+    "keywords": ["apps reloading", "ram killing apps", "poor ram management", "apps closing in background", "background apps reload"]
+  },
+  "camera_wont_focus": {
+    "category": "Camera & Optical",
+    "description": "Rear or front camera produces blurry images and autofocus hunts endlessly",
+    "keywords": ["camera wont focus", "blurry camera", "camera out of focus", "autofocus hunting", "camera focus broken", "macro blur"]
+  },
+  "camera_app_crashing": {
+    "category": "Camera & Optical",
+    "description": "Opening camera app displays black preview for 3 seconds then force-closes",
+    "keywords": ["camera app crashing", "camera crashes", "cant open camera", "camera error", "camera force closes", "camera closes automatically"]
+  },
+  "camera_lens_buzzing_rattling": {
+    "category": "Camera & Optical",
+    "description": "Optical Image Stabilization (OIS) gyroscope vibrates or buzzes when camera opens",
+    "keywords": ["camera buzzing", "camera rattling", "camera vibrating", "ois buzzing", "shaking camera lens", "camera lens vibrating"]
+  },
+  "blurry_front_selfie_camera": {
+    "category": "Camera & Optical",
+    "description": "Front facing selfie camera has haze, dust under lens glass, or hazy glow",
+    "keywords": ["blurry selfie camera", "front camera hazy", "dust under camera lens", "selfie camera cloudy", "front lens haze"]
+  },
+  "no_audio_from_loudspeaker": {
+    "category": "Audio & Microphones",
+    "description": "No sound output from bottom loudspeaker during media playback, videos, or speakerphone",
+    "keywords": ["no sound", "loudspeaker not working", "no audio", "speaker dead", "sound not playing", "speakerphone silent"]
+  },
+  "distorted_crackling_speaker": {
+    "category": "Audio & Microphones",
+    "description": "Audio output crackles, rattles, or buzzes at medium to high volume",
+    "keywords": ["crackling speaker", "distorted audio", "speaker buzzes", "speaker rattling", "muffled sound", "fuzzy speaker"]
+  },
+  "microphone_caller_cant_hear": {
+    "category": "Audio & Microphones",
+    "description": "Callers report hearing nothing, muffled voice, or extreme static during voice calls",
+    "keywords": ["mic not working", "caller cant hear me", "microphone muffled", "no voice on call", "broken microphone", "mic silent"]
+  },
+  "earpiece_volume_extremely_low": {
+    "category": "Audio & Microphones",
+    "description": "Call audio through top earpiece receiver is barely audible even at max volume",
+    "keywords": ["earpiece low volume", "cant hear calls", "top speaker quiet", "earpiece muffled", "ear speaker barely audible"]
+  },
+  "headphone_jack_audio_defect": {
+    "category": "Audio & Microphones",
+    "description": "Audio only plays in one ear or triggers crackling when 3.5mm plug is rotated",
+    "keywords": ["headphone jack crackling", "audio in one ear", "3.5mm jack loose", "headphone port loose", "headphone jack broken"]
+  },
+  "boot_loop_restarting_endlessly": {
+    "category": "OS & Software",
+    "description": "Device boots to manufacturer logo, freezes, shuts off, and reboots in infinite loop",
+    "keywords": ["boot loop", "bootloop", "stuck on logo", "restarting endlessly", "infinite restart", "stuck on apple logo", "stuck on android logo"]
+  },
+  "system_update_installation_failure": {
+    "category": "OS & Software",
+    "description": "OTA firmware update downloads but fails during verification or installation",
+    "keywords": ["update failed", "cant install update", "firmware update error", "ota update stuck", "system update verification failure"]
+  },
+  "app_crashing_on_launch": {
+    "category": "OS & Software",
+    "description": "Multiple core apps crash immediately upon launching to home screen",
+    "keywords": ["apps crashing", "apps force close", "apps closing immediately", "app keeps stopping", "cant open apps"]
+  },
+  "blue_screen_of_death_bsod": {
+    "category": "OS & Software",
+    "description": "Windows PC crashes with stop code blue screen (BSOD) or Mac kernel panic",
+    "keywords": ["blue screen", "bsod", "kernel panic", "stop code crash", "windows blue screen", "system crash blue screen"]
+  },
+  "os_stuck_in_recovery_dfu_mode": {
+    "category": "OS & Software",
+    "description": "Device boots directly into Fastboot, Recovery, or DFU mode and refuses to boot OS",
+    "keywords": ["stuck in recovery", "fastboot mode", "dfu mode", "stuck in fastboot", "recovery mode loop", "connect to pc icon"]
+  },
+  "adware_unwanted_popups": {
+    "category": "Mobile Security & Malware",
+    "description": "Fullscreen advertisements appear on home screen even when all apps are closed",
+    "keywords": ["unwanted popups", "fullscreen ads", "adware", "popups on home screen", "phone infected with ads", "random ads appearing"]
+  },
+  "browser_redirect_hijacker": {
+    "category": "Mobile Security & Malware",
+    "description": "Web browser redirects all queries to spam sweepstake or malicious warning URLs",
+    "keywords": ["browser redirect", "browser hijacked", "redirecting to spam", "fake virus warning", "search engine hijacked"]
+  },
+  "unauthorized_battery_data_usage": {
+    "category": "Mobile Security & Malware",
+    "description": "Obscure unnamed background app consumes gigabytes of data and 40% battery overnight",
+    "keywords": ["suspicious data usage", "unauthorized app battery", "spyware data drain", "background data spike", "hidden app draining data"]
+  },
+  "compromised_root_jailbreak_detected": {
+    "category": "Mobile Security & Malware",
+    "description": "Banking and enterprise apps refuse to open due to compromised system integrity",
+    "keywords": ["root detected", "jailbreak detected", "safety net failed", "integrity check failed", "banking app blocked root"]
+  },
+  "liquid_damage_indicator_tripped": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Liquid Contact Indicator (LCI) inside SIM tray or headphone jack turned bright red",
+    "keywords": ["water damage", "dropped in water", "liquid indicator red", "lci tripped", "phone got wet", "water ingress"]
+  },
+  "loose_wobbly_charging_port": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Charging cable wiggles loosely and only charges when bent at an awkward angle",
+    "keywords": ["loose charging port", "charging cable loose", "usb port wobbly", "have to bend cable to charge", "loose usb c port", "lightning port loose"]
+  },
+  "broken_volume_power_buttons": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Physical side button is stuck, sunken, or fails to click or register depression",
+    "keywords": ["button stuck", "power button broken", "volume button not working", "sunken power button", "button not clicking"]
+  },
+  "fingerprint_biometric_failure": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Fingerprint scanner fails to enroll new fingers or consistently rejects valid prints",
+    "keywords": ["fingerprint not working", "touch id failed", "fingerprint scanner broken", "cant scan fingerprint", "biometric failure"]
+  },
+  "face_unlock_depth_sensor_failure": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Face ID / 3D facial recognition sensor disabled or shows 'Face ID Not Available'",
+    "keywords": ["face id not working", "face unlock failed", "face id disabled", "true depth camera failure", "cant set up face id"]
+  },
+  "proximity_sensor_screen_wont_sleep": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Screen remains illuminated against cheek during calls, resulting in accidental mute taps",
+    "keywords": ["screen stays on during call", "proximity sensor broken", "accidental face touch on call", "screen wont turn off on ear"]
+  },
+  "vibration_motor_haptic_failure": {
+    "category": "Physical Hardware & Sensors",
+    "description": "Device does not vibrate on silent mode or haptic engine makes loud metallic clacking",
+    "keywords": ["no vibration", "haptics not working", "vibration motor broken", "haptic rattling", "vibration engine dead"]
+  }
+}

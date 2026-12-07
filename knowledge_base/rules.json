@@ -1,0 +1,902 @@
+[
+  {
+    "rule_id": "RULE_001",
+    "category": "Battery & Power",
+    "conditions": ["device_wont_charge", "loose_wobbly_charging_port"],
+    "conclusion": "Damaged USB-C or Lightning Port Daughterboard",
+    "certainty_factor": 0.94,
+    "severity": "Medium",
+    "explanation": "Wobbly connection combined with total charging failure indicates physical contact fatigue or broken solder joints on the charging daughterboard."
+  },
+  {
+    "rule_id": "RULE_002",
+    "category": "Battery & Power",
+    "conditions": ["swollen_battery"],
+    "conclusion": "Critical Lithium-Ion Battery Delamination & Gas Expansion",
+    "certainty_factor": 0.98,
+    "severity": "Critical",
+    "explanation": "A bulging battery generates hydrogen and oxygen pouch gas from electrolyte breakdown, presenting a hazardous thermal runaway puncture risk."
+  },
+  {
+    "rule_id": "RULE_003",
+    "category": "Battery & Power",
+    "conditions": ["rapid_battery_drain", "spontaneous_shutdown"],
+    "conclusion": "Severe Battery Chemistry Degradation & High Internal Resistance",
+    "certainty_factor": 0.92,
+    "severity": "High",
+    "explanation": "Spontaneous shutdown above 20% occurs when high internal battery resistance causes instantaneous voltage sag below the SoC power-management cutoff."
+  },
+  {
+    "rule_id": "RULE_004",
+    "category": "Battery & Power",
+    "conditions": ["slow_charging", "device_overheating"],
+    "conclusion": "Thermal Charging Throttle & High Cable Resistance",
+    "certainty_factor": 0.88,
+    "severity": "Medium",
+    "explanation": "Power Management IC (PMIC) steps down charging current to 500mA trickle mode when battery core thermistor exceeds 42C to prevent thermal stress."
+  },
+  {
+    "rule_id": "RULE_005",
+    "category": "Battery & Power",
+    "conditions": ["device_wont_power_on", "device_wont_charge"],
+    "conclusion": "Blown Mainboard Charging IC (Tristar/Hydra/PMIC) or Dead Battery",
+    "certainty_factor": 0.90,
+    "severity": "Critical",
+    "explanation": "Complete refusal to charge or power on typically traces to a shorted VDD_MAIN rail or fried USB power controller IC."
+  },
+  {
+    "rule_id": "RULE_006",
+    "category": "Battery & Power",
+    "conditions": ["spontaneous_shutdown", "device_overheating"],
+    "conclusion": "Emergency Thermal Shutdown Triggered by PMIC",
+    "certainty_factor": 0.89,
+    "severity": "High",
+    "explanation": "Hardware watchdog thermistors shut down power rails when silicon die junction temperatures exceed the 105C safety threshold."
+  },
+  {
+    "rule_id": "RULE_007",
+    "category": "Battery & Power",
+    "conditions": ["rapid_battery_drain", "device_overheating"],
+    "conclusion": "Rogue Background Process or Secondary Power Rail Short",
+    "certainty_factor": 0.86,
+    "severity": "High",
+    "explanation": "Simultaneous rapid discharge and heat generation without active gaming signifies continuous 100% CPU core utilization or parasitic capacitor leakage."
+  },
+  {
+    "rule_id": "RULE_008",
+    "category": "Battery & Power",
+    "conditions": ["device_wont_charge", "device_overheating"],
+    "conclusion": "Battery Thermal Sensor (NTC Thermistor) Fault",
+    "certainty_factor": 0.87,
+    "severity": "High",
+    "explanation": "A shorted or open NTC thermistor line falsely signals overheating to the charging IC, disabling charging via firmware interlock."
+  },
+  {
+    "rule_id": "RULE_009",
+    "category": "Battery & Power",
+    "conditions": ["slow_charging", "loose_wobbly_charging_port"],
+    "conclusion": "Debris and Compacted Pocket Lint in Charging Port",
+    "certainty_factor": 0.91,
+    "severity": "Low",
+    "explanation": "Compacted lint prevents full pin seating on VBUS lines, triggering fallback to slow 0.5A USB standard charging."
+  },
+  {
+    "rule_id": "RULE_010",
+    "category": "Battery & Power",
+    "conditions": ["device_wont_power_on", "rapid_battery_drain"],
+    "conclusion": "Deep Battery Over-Discharge Below Cutoff Threshold (2.5V)",
+    "certainty_factor": 0.85,
+    "severity": "Medium",
+    "explanation": "When lithium cell voltage drops below 2.5V, the internal battery protection circuit opens, requiring pre-charge rejuvenation current."
+  },
+  {
+    "rule_id": "RULE_011",
+    "category": "Display & Touch",
+    "conditions": ["touch_unresponsive", "screen_flickering"],
+    "conclusion": "Loose or Fractured Display Digitizer Flex Cable",
+    "certainty_factor": 0.93,
+    "severity": "High",
+    "explanation": "Simultaneous visual flicker and digitizer failure point directly to micro-cracks or loose FPC connector contacts on the display ribbon assembly."
+  },
+  {
+    "rule_id": "RULE_012",
+    "category": "Display & Touch",
+    "conditions": ["ghost_touch"],
+    "conclusion": "Damaged Capacitive Touch Layer or Low-Quality Replacement Panel",
+    "certainty_factor": 0.90,
+    "severity": "Medium",
+    "explanation": "Erratic phantom inputs stem from localized capacitance leakage, micro-fractures in the ITO (indium tin oxide) grid, or unshielded third-party panels."
+  },
+  {
+    "rule_id": "RULE_013",
+    "category": "Display & Touch",
+    "conditions": ["black_screen_with_audio"],
+    "conclusion": "Blown Display Backlight Fuse or Broken OLED Substrate",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "Operational audio and haptics prove the CPU and OS are fully booted; a totally dark screen indicates an open display backlight fuse or cracked OLED driver IC."
+  },
+  {
+    "rule_id": "RULE_014",
+    "category": "Display & Touch",
+    "conditions": ["vertical_lines_on_screen"],
+    "conclusion": "OLED Column Driver IC Failure or COF Ribbon Delamination",
+    "certainty_factor": 0.96,
+    "severity": "High",
+    "explanation": "Vertical colored lines occur when the microscopic Chip-on-Flex (COF) bonding adhesive connecting the glass substrate to the driver circuitry separates."
+  },
+  {
+    "rule_id": "RULE_015",
+    "category": "Display & Touch",
+    "conditions": ["screen_burn_in"],
+    "conclusion": "Permanent Organic Subpixel Phosphor Degradation (AMOLED Burn-In)",
+    "certainty_factor": 0.98,
+    "severity": "Low",
+    "explanation": "Uneven aging of organic blue subpixels under static high-luminance UI elements causes irreversible differential luminosity loss."
+  },
+  {
+    "rule_id": "RULE_016",
+    "category": "Display & Touch",
+    "conditions": ["screen_flickering", "device_overheating"],
+    "conclusion": "Thermal Display Driver IC Glitching",
+    "certainty_factor": 0.86,
+    "severity": "Medium",
+    "explanation": "Excessive internal chassis heat destabilizes the display timing controller (TCON) and PWM backlight modulation circuits."
+  },
+  {
+    "rule_id": "RULE_017",
+    "category": "Display & Touch",
+    "conditions": ["touch_unresponsive", "ghost_touch"],
+    "conclusion": "Digitizer Controller IC (Touch IC) Failure or Board Separation",
+    "certainty_factor": 0.92,
+    "severity": "High",
+    "explanation": "Severe touch anomalies indicate cracked BGA solder balls beneath the touch controller IC on the logic board."
+  },
+  {
+    "rule_id": "RULE_018",
+    "category": "Display & Touch",
+    "conditions": ["black_screen_with_audio", "liquid_damage_indicator_tripped"],
+    "conclusion": "Corroded Display Connector Solder Joint from Fluid Ingress",
+    "certainty_factor": 0.94,
+    "severity": "Critical",
+    "explanation": "High voltage LED backlight rails (up to 20V) rapidly electrolyze and corrode when exposed to moisture."
+  },
+  {
+    "rule_id": "RULE_019",
+    "category": "Display & Touch",
+    "conditions": ["screen_flickering", "vertical_lines_on_screen"],
+    "conclusion": "Physical Screen Impact / Pressure Damage to Glass Substrate",
+    "certainty_factor": 0.91,
+    "severity": "High",
+    "explanation": "Internal micro-fractures in the ultra-thin display panel break traces, causing scan-line flickering and vertical line artifacts."
+  },
+  {
+    "rule_id": "RULE_020",
+    "category": "Display & Touch",
+    "conditions": ["touch_unresponsive", "black_screen_with_audio"],
+    "conclusion": "Complete Display Assembly Electrical Disconnection",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "The entire display ribbon connector has unseated from the logic board socket, severing MIPI display and I2C touch lines."
+  },
+  {
+    "rule_id": "RULE_021",
+    "category": "Performance & Thermal",
+    "conditions": ["device_overheating", "thermal_throttling"],
+    "conclusion": "Degraded Thermal Paste or Vapor Chamber Failure",
+    "certainty_factor": 0.94,
+    "severity": "High",
+    "explanation": "Dried thermal paste or unsealed copper heat pipe loss prevents heat conduction away from the SoC die to the chassis radiator."
+  },
+  {
+    "rule_id": "RULE_022",
+    "category": "Performance & Thermal",
+    "conditions": ["fan_running_loud_constantly", "severe_ui_lag"],
+    "conclusion": "Clogged Cooling Radiator Fins / Dust Blanket Over Heat Dissipator",
+    "certainty_factor": 0.92,
+    "severity": "Medium",
+    "explanation": "Dust blockages eliminate forced convection airflow, forcing the fan to peak RPM while thermal throttling cripples CPU clock frequency."
+  },
+  {
+    "rule_id": "RULE_023",
+    "category": "Performance & Thermal",
+    "conditions": ["severe_ui_lag", "thermal_throttling"],
+    "conclusion": "SoC Frequency Capping due to Severe Thermal Ceiling",
+    "certainty_factor": 0.91,
+    "severity": "Medium",
+    "explanation": "The operating system governor clamps CPU frequencies to minimum power states (e.g. 400MHz) to protect the silicon die."
+  },
+  {
+    "rule_id": "RULE_024",
+    "category": "Performance & Thermal",
+    "conditions": ["device_overheating", "severe_ui_lag"],
+    "conclusion": "Runaway Kernel Thread or Corrupted System Service",
+    "certainty_factor": 0.88,
+    "severity": "Medium",
+    "explanation": "A rogue process in an infinite execution loop exhausts 100% of CPU time on prime cores, producing heat and blocking UI dispatch."
+  },
+  {
+    "rule_id": "RULE_025",
+    "category": "Performance & Thermal",
+    "conditions": ["fan_running_loud_constantly", "device_overheating"],
+    "conclusion": "Thermal Interface Material (TIM) Pump-Out / Dried Compound",
+    "certainty_factor": 0.93,
+    "severity": "High",
+    "explanation": "Thermal pump-out creates air gaps between the CPU heat spreader and cooler heatsink, insulating the chip from the fan."
+  },
+  {
+    "rule_id": "RULE_026",
+    "category": "Performance & Thermal",
+    "conditions": ["severe_ui_lag", "ram_management_killing_apps"],
+    "conclusion": "Severe Low-Memory Thrashing (LPDDR RAM Exhaustion)",
+    "certainty_factor": 0.90,
+    "severity": "Medium",
+    "explanation": "The Linux/Darwin low-memory killer (LMK) continuously terminates background processes while swapping compressed pages to slow NAND."
+  },
+  {
+    "rule_id": "RULE_027",
+    "category": "Performance & Thermal",
+    "conditions": ["device_overheating", "rapid_battery_drain"],
+    "conclusion": "Short-Circuit on Mainboard Secondary Voltage Rail",
+    "certainty_factor": 0.87,
+    "severity": "Critical",
+    "explanation": "A cracked MLCC decoupling capacitor passing current to ground generates continuous localized heat and rapidly drains the cell."
+  },
+  {
+    "rule_id": "RULE_028",
+    "category": "Performance & Thermal",
+    "conditions": ["thermal_throttling", "fan_running_loud_constantly"],
+    "conclusion": "Defective Cooling Fan Bearing or Impeller Stiction",
+    "certainty_factor": 0.89,
+    "severity": "Medium",
+    "explanation": "A worn fluid dynamic bearing creates noise and fails to generate the required cubic-feet-per-minute (CFM) static pressure."
+  },
+  {
+    "rule_id": "RULE_029",
+    "category": "Performance & Thermal",
+    "conditions": ["device_overheating", "device_wont_charge"],
+    "conclusion": "Charging Controller Thermal Cutoff Engagement",
+    "certainty_factor": 0.92,
+    "severity": "High",
+    "explanation": "Charging protocols halt current flow when board sensors detect temperatures beyond the 45C Li-ion chemical safety ceiling."
+  },
+  {
+    "rule_id": "RULE_030",
+    "category": "Performance & Thermal",
+    "conditions": ["severe_ui_lag", "storage_full_warning"],
+    "conclusion": "NAND Flash SLC Cache Exhaustion & Garbage Collection Stalling",
+    "certainty_factor": 0.94,
+    "severity": "Medium",
+    "explanation": "When free storage falls below 10%, the NAND controller cannot perform TRIM or SLC write buffering, bringing filesystem write speeds to a crawl."
+  },
+  {
+    "rule_id": "RULE_031",
+    "category": "Connectivity & Networking",
+    "conditions": ["wifi_disconnecting_frequently", "bluetooth_pairing_failure"],
+    "conclusion": "Faulty Combo Wi-Fi/Bluetooth Chipset or Loose Coaxial Antenna",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "Wi-Fi and Bluetooth share the 2.4GHz spectrum, antenna arrays, and transceiver silicon; joint failure points directly to hardware module failure."
+  },
+  {
+    "rule_id": "RULE_032",
+    "category": "Connectivity & Networking",
+    "conditions": ["no_cellular_service"],
+    "conclusion": "Baseband Processor (Modem) Failure or Dislodged SIM Tray Contact",
+    "certainty_factor": 0.90,
+    "severity": "High",
+    "explanation": "A missing IMEI in settings or perpetual 'Searching...' indicates baseband power management IC (BB-PMIC) or RF front-end failure."
+  },
+  {
+    "rule_id": "RULE_033",
+    "category": "Connectivity & Networking",
+    "conditions": ["wifi_disconnecting_frequently"],
+    "conclusion": "2.4GHz / 5GHz Antenna Flex Disconnection or Router Channel Congestion",
+    "certainty_factor": 0.85,
+    "severity": "Low",
+    "explanation": "Frequent signal attenuation suggests an unclipped U.FL micro-coaxial antenna lead or aggressive roaming threshold."
+  },
+  {
+    "rule_id": "RULE_034",
+    "category": "Connectivity & Networking",
+    "conditions": ["gps_location_inaccurate"],
+    "conclusion": "GNSS Antenna Shielding Failure or Compass Magnetometer Miscalibration",
+    "certainty_factor": 0.88,
+    "severity": "Low",
+    "explanation": "GPS requires line-of-sight to at least 4 satellites; poor RF shielding or damaged top antenna flex impairs satellite signal-to-noise ratio (SNR)."
+  },
+  {
+    "rule_id": "RULE_035",
+    "category": "Connectivity & Networking",
+    "conditions": ["nfc_payment_failure"],
+    "conclusion": "Rear Housing NFC Antenna Coil Disconnection or Damage",
+    "certainty_factor": 0.92,
+    "severity": "Low",
+    "explanation": "The 13.56MHz near-field induction coil adhered to the battery or back cover has torn spring contacts or trace fractures."
+  },
+  {
+    "rule_id": "RULE_036",
+    "category": "Connectivity & Networking",
+    "conditions": ["no_cellular_service", "liquid_damage_indicator_tripped"],
+    "conclusion": "Corroded RF Power Amplifier (PA) or Baseband Power Rail",
+    "certainty_factor": 0.96,
+    "severity": "Critical",
+    "explanation": "RF transceiver and power amplifier chips live close to the bottom frame edge, making them acutely vulnerable to moisture corrosion."
+  },
+  {
+    "rule_id": "RULE_037",
+    "category": "Connectivity & Networking",
+    "conditions": ["bluetooth_pairing_failure"],
+    "conclusion": "Corrupted Bluetooth Cache or High 2.4GHz RF Noise Floor",
+    "certainty_factor": 0.82,
+    "severity": "Low",
+    "explanation": "Bluetooth daemon cache corruption prevents pairing handshakes, or local 2.4GHz interference overwhelms low-energy advertisements."
+  },
+  {
+    "rule_id": "RULE_038",
+    "category": "Connectivity & Networking",
+    "conditions": ["wifi_disconnecting_frequently", "no_cellular_service"],
+    "conclusion": "Chassis Frame Grounding Failure or Motherboard Interposer Separation",
+    "certainty_factor": 0.93,
+    "severity": "Critical",
+    "explanation": "Modern sandwich motherboards (iPhone / Galaxy) split logic and RF onto two boards joined by perimeter solder balls which fracture upon drop impacts."
+  },
+  {
+    "rule_id": "RULE_039",
+    "category": "Connectivity & Networking",
+    "conditions": ["gps_location_inaccurate", "wifi_disconnecting_frequently"],
+    "conclusion": "Upper Antenna Flex Assembly Fracture",
+    "certainty_factor": 0.89,
+    "severity": "Medium",
+    "explanation": "The upper chassis antenna flex houses both secondary Wi-Fi MIMO arrays and primary GPS L1/L5 reception lines."
+  },
+  {
+    "rule_id": "RULE_040",
+    "category": "Connectivity & Networking",
+    "conditions": ["nfc_payment_failure", "device_wont_charge"],
+    "conclusion": "Damaged Rear Wireless Charging & NFC Combo Ribbon",
+    "certainty_factor": 0.91,
+    "severity": "Medium",
+    "explanation": "On modern devices, the Qi wireless charging coil and NFC antenna form an integrated assembly sharing a single motherboard FPC header."
+  },
+  {
+    "rule_id": "RULE_041",
+    "category": "Storage & Memory",
+    "conditions": ["storage_full_warning", "app_crashing_on_launch"],
+    "conclusion": "Filesystem Out-of-Space Inode Allocation Failure",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "When zero bytes remain on the system partition, SQLite database write transactions fail, causing applications to crash instantly."
+  },
+  {
+    "rule_id": "RULE_042",
+    "category": "Storage & Memory",
+    "conditions": ["corrupted_sd_card"],
+    "conclusion": "Bad Flash Memory Blocks or Worn MicroSD Controller",
+    "certainty_factor": 0.93,
+    "severity": "Medium",
+    "explanation": "Flash cells degrade past endurance write cycles, prompting the onboard memory controller to lock into read-only survival mode."
+  },
+  {
+    "rule_id": "RULE_043",
+    "category": "Storage & Memory",
+    "conditions": ["slow_app_launch_io_lag", "severe_ui_lag"],
+    "conclusion": "NAND Flash Memory Controller Degradation (High Read Latency)",
+    "certainty_factor": 0.89,
+    "severity": "Medium",
+    "explanation": "Worn UFS or NVMe storage blocks trigger repeated hardware error-correction (ECC) cycles, causing massive 200ms+ I/O queue wait times."
+  },
+  {
+    "rule_id": "RULE_044",
+    "category": "Storage & Memory",
+    "conditions": ["ram_management_killing_apps"],
+    "conclusion": "Aggressive OS Task-Killer Configuration or Memory Leak",
+    "certainty_factor": 0.87,
+    "severity": "Low",
+    "explanation": "Manufacturer battery optimization algorithms or a single leaky app consuming RAM forces the OS to aggressively purge cached processes."
+  },
+  {
+    "rule_id": "RULE_045",
+    "category": "Storage & Memory",
+    "conditions": ["slow_app_launch_io_lag", "storage_full_warning"],
+    "conclusion": "APFS / ext4 Metadata Fragmentation Under Full Storage",
+    "certainty_factor": 0.92,
+    "severity": "Medium",
+    "explanation": "Full storage prevents contiguous file allocation, causing the filesystem B-Tree metadata to fragment across thousands of discontinuous flash sectors."
+  },
+  {
+    "rule_id": "RULE_046",
+    "category": "Storage & Memory",
+    "conditions": ["storage_full_warning", "boot_loop_restarting_endlessly"],
+    "conclusion": "Critical Storage Full Bootloop (White Apple / Boot Stalling)",
+    "certainty_factor": 0.97,
+    "severity": "Critical",
+    "explanation": "Booting requires writing temporary lock files and dynamic caches; zero free space causes launchd to crash during early user-space initialization."
+  },
+  {
+    "rule_id": "RULE_047",
+    "category": "Storage & Memory",
+    "conditions": ["corrupted_sd_card", "slow_app_launch_io_lag"],
+    "conclusion": "Corrupt SD Card Blocking System Media Scanner Service",
+    "certainty_factor": 0.90,
+    "severity": "Medium",
+    "explanation": "The Android media-storage scanner thread hangs indefinitely attempting to parse corrupted partition tables on the external card."
+  },
+  {
+    "rule_id": "RULE_048",
+    "category": "Storage & Memory",
+    "conditions": ["ram_management_killing_apps", "severe_ui_lag"],
+    "conclusion": "ZRAM Compressed Swap Pool Saturation",
+    "certainty_factor": 0.88,
+    "severity": "Medium",
+    "explanation": "When physical RAM is completely filled, CPU cycles are consumed decompressing pages in ZRAM swap, creating noticeable UI micro-stutters."
+  },
+  {
+    "rule_id": "RULE_049",
+    "category": "Storage & Memory",
+    "conditions": ["corrupted_sd_card", "camera_app_crashing"],
+    "conclusion": "Camera Storage Target Pointing to Inaccessible SD Path",
+    "certainty_factor": 0.91,
+    "severity": "Low",
+    "explanation": "Camera software crashes when its primary image write target points to a read-only or unmounted external memory path."
+  },
+  {
+    "rule_id": "RULE_050",
+    "category": "Storage & Memory",
+    "conditions": ["storage_full_warning", "system_update_installation_failure"],
+    "conclusion": "Insufficient System Buffer for OTA Firmware Extraction",
+    "certainty_factor": 0.96,
+    "severity": "Medium",
+    "explanation": "Operating system updates require at least 5GB to 10GB of scratch space to download, verify SHA-256 signatures, and unpack delta images."
+  },
+  {
+    "rule_id": "RULE_051",
+    "category": "Camera & Optical",
+    "conditions": ["camera_wont_focus"],
+    "conclusion": "Broken Voice Coil Motor (VCM) Autofocus Actuator",
+    "certainty_factor": 0.94,
+    "severity": "Medium",
+    "explanation": "Physical drops bend the microscopic suspension springs of the voice coil motor (VCM), jamming lens barrel movement."
+  },
+  {
+    "rule_id": "RULE_052",
+    "category": "Camera & Optical",
+    "conditions": ["camera_lens_buzzing_rattling"],
+    "conclusion": "Damaged Optical Image Stabilization (OIS) Gyroscope Servo",
+    "certainty_factor": 0.97,
+    "severity": "High",
+    "explanation": "High-frequency vibrations (e.g. motorcycle handlebars) shatter or misalign the electromagnet coils controlling floating lens stabilization."
+  },
+  {
+    "rule_id": "RULE_053",
+    "category": "Camera & Optical",
+    "conditions": ["camera_app_crashing"],
+    "conclusion": "Camera Sensor MIPI CSI-2 Bus Failure or Blown Power Rail",
+    "certainty_factor": 0.91,
+    "severity": "Medium",
+    "explanation": "The camera daemon terminates if the CMOS image sensor fails to return an I2C handshake ACK on boot within 500ms."
+  },
+  {
+    "rule_id": "RULE_054",
+    "category": "Camera & Optical",
+    "conditions": ["blurry_front_selfie_camera"],
+    "conclusion": "Condensation or Dust Ingress Beneath Front Lens Aperture",
+    "certainty_factor": 0.89,
+    "severity": "Low",
+    "explanation": "Damaged screen perimeter adhesive allows micro-particulate or moisture to coat the internal face of the glass above the front sensor."
+  },
+  {
+    "rule_id": "RULE_055",
+    "category": "Camera & Optical",
+    "conditions": ["camera_wont_focus", "camera_lens_buzzing_rattling"],
+    "conclusion": "Complete Camera Optical Module Structural Failure",
+    "certainty_factor": 0.98,
+    "severity": "High",
+    "explanation": "Concurrently broken VCM focus coils and OIS servos require full modular replacement of the camera sensor assembly."
+  },
+  {
+    "rule_id": "RULE_056",
+    "category": "Camera & Optical",
+    "conditions": ["camera_app_crashing", "camera_wont_focus"],
+    "conclusion": "Secondary Telephoto/Ultra-Wide Camera Communication Failure",
+    "certainty_factor": 0.87,
+    "severity": "Medium",
+    "explanation": "Multi-lens arrays crash the primary camera application if auxiliary depth or telephoto sensors return corrupt calibration data."
+  },
+  {
+    "rule_id": "RULE_057",
+    "category": "Camera & Optical",
+    "conditions": ["blurry_front_selfie_camera", "face_unlock_depth_sensor_failure"],
+    "conclusion": "Compromised TrueDepth / Dot Projector Sensor Array",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "The front infrared dot projector and flood illuminator are co-packaged with the selfie module; damage disables biometric 3D facial mapping."
+  },
+  {
+    "rule_id": "RULE_058",
+    "category": "Camera & Optical",
+    "conditions": ["camera_app_crashing", "liquid_damage_indicator_tripped"],
+    "conclusion": "Corroded Camera Connector Pins on Logic Board",
+    "certainty_factor": 0.93,
+    "severity": "Critical",
+    "explanation": "Camera power rails operate at 2.8V, 1.8V, and 1.2V; liquid bridging these low-voltage lines shorts sensor control lines to ground."
+  },
+  {
+    "rule_id": "RULE_059",
+    "category": "Camera & Optical",
+    "conditions": ["camera_wont_focus", "device_overheating"],
+    "conclusion": "Thermal Sensor Drift Inside Image Signal Processor (ISP)",
+    "certainty_factor": 0.84,
+    "severity": "Low",
+    "explanation": "Extreme SoC thermal loads degrade real-time phase-detection autofocus (PDAF) pixel processing inside the integrated ISP."
+  },
+  {
+    "rule_id": "RULE_060",
+    "category": "Camera & Optical",
+    "conditions": ["camera_lens_buzzing_rattling", "camera_app_crashing"],
+    "conclusion": "OIS Driver IC Circuit Short-Circuit",
+    "certainty_factor": 0.92,
+    "severity": "High",
+    "explanation": "An internal coil short within the stabilization driver pulls excess current from the camera LDO regulator, tripping system over-current protection."
+  },
+  {
+    "rule_id": "RULE_061",
+    "category": "Audio & Microphones",
+    "conditions": ["distorted_crackling_speaker"],
+    "conclusion": "Blown Speaker Diaphragm or Metal Shavings in Acoustic Cavity",
+    "certainty_factor": 0.93,
+    "severity": "Medium",
+    "explanation": "Magnetic loudspeaker drivers attract ferrous micro-debris through speaker grilles, puncturing the Mylar speaker diaphragm."
+  },
+  {
+    "rule_id": "RULE_062",
+    "category": "Audio & Microphones",
+    "conditions": ["microphone_caller_cant_hear"],
+    "conclusion": "Clogged Primary Microphone Acoustic Port or Dead MEMS Mic",
+    "certainty_factor": 0.91,
+    "severity": "High",
+    "explanation": "The sub-millimeter bottom microphone port is blocked with lint, or the microscopic surface-mount MEMS silicon microphone has failed."
+  },
+  {
+    "rule_id": "RULE_063",
+    "category": "Audio & Microphones",
+    "conditions": ["no_audio_from_loudspeaker"],
+    "conclusion": "Burned Loudspeaker Voice Coil or Audio Amplifier IC Short",
+    "certainty_factor": 0.94,
+    "severity": "High",
+    "explanation": "Complete loss of loudspeaker output signifies an open circuit in the micro-voice coil or a blown SmartPA (Audio Power Amplifier) chip."
+  },
+  {
+    "rule_id": "RULE_064",
+    "category": "Audio & Microphones",
+    "conditions": ["earpiece_volume_extremely_low"],
+    "conclusion": "Earwax and Cosmetic Makeup Clogging Receiver Grille Mesh",
+    "certainty_factor": 0.95,
+    "severity": "Low",
+    "explanation": "The fine acoustic mesh protecting the top earpiece receiver becomes clogged with facial oils and dust, blocking 90% of sound pressure."
+  },
+  {
+    "rule_id": "RULE_065",
+    "category": "Audio & Microphones",
+    "conditions": ["headphone_jack_audio_defect"],
+    "conclusion": "Oxidized or Splayed 3.5mm Jack Contact Pins",
+    "certainty_factor": 0.89,
+    "severity": "Low",
+    "explanation": "Internal spring-loaded contacts inside the 3.5mm TRRS audio jack have bent outward or accumulated non-conductive oxidation."
+  },
+  {
+    "rule_id": "RULE_066",
+    "category": "Audio & Microphones",
+    "conditions": ["distorted_crackling_speaker", "no_audio_from_loudspeaker"],
+    "conclusion": "Degrading Audio Codec IC / SmartPA Failure",
+    "certainty_factor": 0.92,
+    "severity": "High",
+    "explanation": "Intermittent audio distortion preceding total silence points directly to failing digital-to-analog converter (DAC) or audio codec silicon."
+  },
+  {
+    "rule_id": "RULE_067",
+    "category": "Audio & Microphones",
+    "conditions": ["microphone_caller_cant_hear", "earpiece_volume_extremely_low"],
+    "conclusion": "Clogged Acoustic Ports on Front/Bottom Chassis Mesh",
+    "certainty_factor": 0.88,
+    "severity": "Low",
+    "explanation": "Simultaneous low earpiece sound and muffled outgoing voice often stem from universal external dirt buildup across audio port grilles."
+  },
+  {
+    "rule_id": "RULE_068",
+    "category": "Audio & Microphones",
+    "conditions": ["no_audio_from_loudspeaker", "microphone_caller_cant_hear"],
+    "conclusion": "Audio Codec IC (e.g. Loop Disease) or Audio Subsystem Board Failure",
+    "certainty_factor": 0.96,
+    "severity": "Critical",
+    "explanation": "Total failure of both microphones and speakers is a hallmark symptom of fractured solder joints underneath the audio codec chip."
+  },
+  {
+    "rule_id": "RULE_069",
+    "category": "Audio & Microphones",
+    "conditions": ["microphone_caller_cant_hear", "liquid_damage_indicator_tripped"],
+    "conclusion": "Water-Damaged MEMS Microphone Diaphragm",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "MEMS microphone acoustic ports lack water seals; water ingress shorts the internal capacitive bias plates and permanently mutes voice capture."
+  },
+  {
+    "rule_id": "RULE_070",
+    "category": "Audio & Microphones",
+    "conditions": ["headphone_jack_audio_defect", "no_audio_from_loudspeaker"],
+    "conclusion": "Stuck Headphone Detection Switch (Device Frozen in Headphone Mode)",
+    "certainty_factor": 0.93,
+    "severity": "Low",
+    "explanation": "A mechanical switch inside the headphone port or dirt bridging the sensing pin tricks the OS into routing all audio to non-existent headphones."
+  },
+  {
+    "rule_id": "RULE_071",
+    "category": "OS & Software",
+    "conditions": ["boot_loop_restarting_endlessly"],
+    "conclusion": "Corrupted OS System Partition or Kernel Panics",
+    "certainty_factor": 0.94,
+    "severity": "Critical",
+    "explanation": "Bootloops indicate that early system init scripts encounter corrupted binaries, missing crypto keys, or unmountable root filesystems."
+  },
+  {
+    "rule_id": "RULE_072",
+    "category": "OS & Software",
+    "conditions": ["blue_screen_of_death_bsod"],
+    "conclusion": "Kernel Driver Fault, Bad System Memory, or Hardware Crash",
+    "certainty_factor": 0.92,
+    "severity": "Critical",
+    "explanation": "Windows BSOD or macOS panic strings identify unhandled exceptions in low-level kernel drivers or corrupt RAM pages."
+  },
+  {
+    "rule_id": "RULE_073",
+    "category": "OS & Software",
+    "conditions": ["app_crashing_on_launch"],
+    "conclusion": "Corrupted App Shared Runtime Cache or Missing System Webview",
+    "certainty_factor": 0.88,
+    "severity": "Medium",
+    "explanation": "Widespread app crashes across third-party apps typically trace to corrupted Google Play Services, Android System Webview, or iOS sandbox tokens."
+  },
+  {
+    "rule_id": "RULE_074",
+    "category": "OS & Software",
+    "conditions": ["os_stuck_in_recovery_dfu_mode"],
+    "conclusion": "Missing or Corrupted Operating System Bootloader / Firmware",
+    "certainty_factor": 0.96,
+    "severity": "Critical",
+    "explanation": "The device cannot locate a valid cryptographically signed boot image, defaulting automatically to hardware fallback recovery/DFU mode."
+  },
+  {
+    "rule_id": "RULE_075",
+    "category": "OS & Software",
+    "conditions": ["system_update_installation_failure"],
+    "conclusion": "Corrupted Firmware Payload or Checksum Signature Mismatch",
+    "certainty_factor": 0.90,
+    "severity": "Medium",
+    "explanation": "Recovery verification halts the update process when the downloaded OTA package fails cryptographic RSA/SHA-256 integrity checks."
+  },
+  {
+    "rule_id": "RULE_076",
+    "category": "OS & Software",
+    "conditions": ["boot_loop_restarting_endlessly", "device_overheating"],
+    "conclusion": "PMIC Brownout or Battery Gas Gauge Calibration Loss",
+    "certainty_factor": 0.87,
+    "severity": "High",
+    "explanation": "Booting draws peak current spikes (~2.5A); a weakened battery collapses in voltage during CPU peak load, restarting the device repeatedly."
+  },
+  {
+    "rule_id": "RULE_077",
+    "category": "OS & Software",
+    "conditions": ["blue_screen_of_death_bsod", "device_overheating"],
+    "conclusion": "CPU/GPU Hardware Instability Induced by Thermal Expansion",
+    "certainty_factor": 0.91,
+    "severity": "Critical",
+    "explanation": "Thermal expansion breaks microscopic flip-chip solder bumps beneath the CPU or GPU under prolonged overheating."
+  },
+  {
+    "rule_id": "RULE_078",
+    "category": "OS & Software",
+    "conditions": ["os_stuck_in_recovery_dfu_mode", "system_update_installation_failure"],
+    "conclusion": "Interrupted Firmware Flashing (Bricked System Image)",
+    "certainty_factor": 0.95,
+    "severity": "Critical",
+    "explanation": "Power loss or cable disconnection during boot partition flashing leaves the device with an incomplete operating system."
+  },
+  {
+    "rule_id": "RULE_079",
+    "category": "OS & Software",
+    "conditions": ["app_crashing_on_launch", "storage_full_warning"],
+    "conclusion": "SQLite Database Lockout Due to Zero Byte Free Disk",
+    "certainty_factor": 0.93,
+    "severity": "Medium",
+    "explanation": "Modern app frameworks enforce journaled database writes before opening; with zero free storage, apps terminate on exception."
+  },
+  {
+    "rule_id": "RULE_080",
+    "category": "OS & Software",
+    "conditions": ["boot_loop_restarting_endlessly", "broken_volume_power_buttons"],
+    "conclusion": "Stuck Physical Power or Volume Button Forcing Continuous Boot Loop",
+    "certainty_factor": 0.95,
+    "severity": "Low",
+    "explanation": "A mechanically jammed power button switch continuously shorts the PWR_KEY pin, causing the device to power on, reset, and repeat indefinitely."
+  },
+  {
+    "rule_id": "RULE_081",
+    "category": "Mobile Security & Malware",
+    "conditions": ["adware_unwanted_popups"],
+    "conclusion": "Malicious Adware / Rogue Accessibility Service App",
+    "certainty_factor": 0.95,
+    "severity": "High",
+    "explanation": "A malicious sideloaded APK has acquired Android 'Draw Over Other Apps' and Accessibility permissions to display uncloseable ad overlays."
+  },
+  {
+    "rule_id": "RULE_082",
+    "category": "Mobile Security & Malware",
+    "conditions": ["browser_redirect_hijacker"],
+    "conclusion": "Compromised DNS Profile or Malicious Webview Worker",
+    "certainty_factor": 0.92,
+    "severity": "Medium",
+    "explanation": "A rogue configuration profile or infected browser cache intercepts URL requests, redirecting outbound traffic to affiliate fraud domains."
+  },
+  {
+    "rule_id": "RULE_083",
+    "category": "Mobile Security & Malware",
+    "conditions": ["unauthorized_battery_data_usage"],
+    "conclusion": "Active Background Spyware / Crypto-Miner Infestation",
+    "certainty_factor": 0.93,
+    "severity": "Critical",
+    "explanation": "Unexplained high data uploads and battery drain while idle are classic signatures of background surveillance exfiltration or crypto-mining scripts."
+  },
+  {
+    "rule_id": "RULE_084",
+    "category": "Mobile Security & Malware",
+    "conditions": ["compromised_root_jailbreak_detected"],
+    "conclusion": "Modified System Partition / Unlocked Bootloader (Integrity Failure)",
+    "certainty_factor": 0.97,
+    "severity": "High",
+    "explanation": "Google Play Integrity or Apple DeviceCheck detects su binaries, Magisk modules, or unsealed bootloader status, disabling secure apps."
+  },
+  {
+    "rule_id": "RULE_085",
+    "category": "Mobile Security & Malware",
+    "conditions": ["adware_unwanted_popups", "browser_redirect_hijacker"],
+    "conclusion": "Severe Browser Hijacker & Malicious Notification Spam",
+    "certainty_factor": 0.94,
+    "severity": "Medium",
+    "explanation": "Abused web notification permissions send persistent lock screen fake security warnings paired with browser URL redirection."
+  },
+  {
+    "rule_id": "RULE_086",
+    "category": "Mobile Security & Malware",
+    "conditions": ["unauthorized_battery_data_usage", "device_overheating"],
+    "conclusion": "Stealth Cryptojacking or Distributed Denial of Service (DDoS) Bot",
+    "certainty_factor": 0.90,
+    "severity": "Critical",
+    "explanation": "A rogue daemon uses multi-threaded CPU cycles to mine cryptocurrency or flood external servers, generating abnormal heat."
+  },
+  {
+    "rule_id": "RULE_087",
+    "category": "Mobile Security & Malware",
+    "conditions": ["adware_unwanted_popups", "unauthorized_battery_data_usage"],
+    "conclusion": "Aggressive Fraudulent Ad-Clicker Trojan",
+    "certainty_factor": 0.91,
+    "severity": "High",
+    "explanation": "The trojan simulates invisible background clicks on pay-per-click ad networks, consuming cellular data and degrading battery life."
+  },
+  {
+    "rule_id": "RULE_088",
+    "category": "Mobile Security & Malware",
+    "conditions": ["compromised_root_jailbreak_detected", "app_crashing_on_launch"],
+    "conclusion": "Banking Security Sandbox Anti-Tamper Crash Trigger",
+    "certainty_factor": 0.92,
+    "severity": "Medium",
+    "explanation": "Enterprise and financial apps purposefully terminate via SIGABRT if memory injection or debugger hooks (Frida/Xposed) are detected."
+  },
+  {
+    "rule_id": "RULE_089",
+    "category": "Mobile Security & Malware",
+    "conditions": ["browser_redirect_hijacker", "unauthorized_battery_data_usage"],
+    "conclusion": "Malicious Proxy / VPN Profile Man-in-the-Middle (MitM)",
+    "certainty_factor": 0.89,
+    "severity": "High",
+    "explanation": "An installed rogue APN or VPN configuration profile routes all unencrypted network traffic through an adversary-controlled proxy server."
+  },
+  {
+    "rule_id": "RULE_090",
+    "category": "Mobile Security & Malware",
+    "conditions": ["adware_unwanted_popups", "ghost_touch"],
+    "conclusion": "Transparent Tapjacking Click-Overlay Exploit",
+    "certainty_factor": 0.86,
+    "severity": "High",
+    "explanation": "A transparent overlay window intercepts user taps intended for regular apps, tricking the user into granting permissions or clicking ads."
+  },
+  {
+    "rule_id": "RULE_091",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["liquid_damage_indicator_tripped"],
+    "conclusion": "Severe Internal Liquid Ingress & Active Electrolytic Corrosion",
+    "certainty_factor": 0.97,
+    "severity": "Critical",
+    "explanation": "A tripped pink/red liquid indicator proves moisture breached the IP68 gasket seals, initiating electrolytic degradation across motherboard SMD parts."
+  },
+  {
+    "rule_id": "RULE_092",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["loose_wobbly_charging_port"],
+    "conclusion": "Worn USB-C Port Tongue / Splayed Ground Shield",
+    "certainty_factor": 0.92,
+    "severity": "Medium",
+    "explanation": "Thousands of cable insertion cycles splay the metallic retention springs inside the charging port, preventing locking retention."
+  },
+  {
+    "rule_id": "RULE_093",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["broken_volume_power_buttons"],
+    "conclusion": "Collapsible Metal Dome Switch Collapse or Tear",
+    "certainty_factor": 0.94,
+    "severity": "Low",
+    "explanation": "The micro tactile metal clicker dome inside the side key ribbon has permanently inverted or fatigue-fractured."
+  },
+  {
+    "rule_id": "RULE_094",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["fingerprint_biometric_failure"],
+    "conclusion": "Optical / Ultrasonic Fingerprint Sensor Miscalibration or Hardware Defect",
+    "certainty_factor": 0.90,
+    "severity": "Medium",
+    "explanation": "Screen replacement without optical recalibration or drop damage to the ultrasonic transducer prevents biometric reading."
+  },
+  {
+    "rule_id": "RULE_095",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["face_unlock_depth_sensor_failure"],
+    "conclusion": "TrueDepth Dot Projector Vertical-Cavity Surface-Emitting Laser (VCSEL) Fault",
+    "certainty_factor": 0.96,
+    "severity": "High",
+    "explanation": "The infrared VCSEL dot projector fails after drops or moisture exposure; system firmware disables Face ID for eye-safety compliance."
+  },
+  {
+    "rule_id": "RULE_096",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["proximity_sensor_screen_wont_sleep"],
+    "conclusion": "Misaligned Infrared Proximity Sensor or Dirty Display Upper Bezel",
+    "certainty_factor": 0.91,
+    "severity": "Low",
+    "explanation": "The infrared proximity diode cannot detect ear reflection due to screen glass misalignment, air gaps, or opaque screen protectors."
+  },
+  {
+    "rule_id": "RULE_097",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["vibration_motor_haptic_failure"],
+    "conclusion": "Failed Linear Resonant Actuator (LRA / Taptic Engine)",
+    "certainty_factor": 0.93,
+    "severity": "Low",
+    "explanation": "Loose mounting screws cause loud metallic rattling, or open coil windings within the linear resonant actuator halt all haptic feedback."
+  },
+  {
+    "rule_id": "RULE_098",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["liquid_damage_indicator_tripped", "device_wont_power_on"],
+    "conclusion": "Catastrophic Mainboard VDD_MAIN Power Rail Liquid Short",
+    "certainty_factor": 0.98,
+    "severity": "Critical",
+    "explanation": "Uncleaned moisture on high-current battery power rails causes copper migration and blown decoupling capacitors, completely preventing power on."
+  },
+  {
+    "rule_id": "RULE_099",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["loose_wobbly_charging_port", "device_wont_charge"],
+    "conclusion": "Broken Soldered CC1/CC2 Logic Pins on USB-C Port",
+    "certainty_factor": 0.95,
+    "severity": "Medium",
+    "explanation": "USB Power Delivery (USB-PD) requires digital communication over Configuration Channel (CC) pins; broken pins stop charger power negotiation."
+  },
+  {
+    "rule_id": "RULE_100",
+    "category": "Physical Hardware & Sensors",
+    "conditions": ["broken_volume_power_buttons", "device_wont_power_on"],
+    "conclusion": "Broken Power Button Flex Line (Device Unable to Trigger Boot Circuit)",
+    "certainty_factor": 0.91,
+    "severity": "Medium",
+    "explanation": "The logic board is fully functional, but the broken power key ribbon cannot pull the PMIC boot signal line low to initiate startup."
+  }
+]

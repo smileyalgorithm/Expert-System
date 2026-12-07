@@ -1,0 +1,132 @@
+{
+  "Battery & Power": {
+    "priority": "Urgent Action (Fire Hazard Prevention)",
+    "tools_required": ["Heat Gun or Thermal Heat Mat (80C)", "Anti-Static Nylon Spudger", "ESD-Safe Curved Tweezers", "99.9% Isopropyl Alcohol (IPA)", "Precision Torx / Pentalobe Screwdrivers", "Digital Multimeter"],
+    "safety_warning": "CRITICAL FIRE HAZARD: Never puncture, bend, or apply metal tools to a swollen or lithium pouch battery. Keep sand or Class D fire extinguisher nearby.",
+    "steps": [
+      "Step 1: Inspect the charging port under 10x magnification for compressed lint; clean using a fine non-conductive plastic probe and 99.9% IPA.",
+      "Step 2: Connect device to a USB power meter (inline voltage/current meter). Normal draw is 5V-9V at 1.5A-2.2A. A zero milliamp reading confirms an open circuit on the VBUS line.",
+      "Step 3: If battery is swollen or bulging, immediately power down the device and disconnect the battery FPC connector from the logic board.",
+      "Step 4: Use 80C heat on the rear panel for 3 minutes to soften battery pull-tab adhesive; slowly pull stretch-release tabs horizontally at a 15-degree angle.",
+      "Step 5: Measure bare battery terminal voltage with a multimeter. If voltage reads below 2.5V, the cell is in deep protection lock; replace with a verified OEM cell.",
+      "Step 6: Test logic board impedance on VDD_MAIN line against ground with multimeter in diode mode. A reading under 0.15V indicates a shorted bypass capacitor."
+    ]
+  },
+  "Display & Touch": {
+    "priority": "High (User Interaction Restoral)",
+    "tools_required": ["Suction Cup Handle", "Ultra-Thin Steel Opening Pick (0.1mm)", "Phillips #000 / Tri-point Y000 Drivers", "Display Adhesive Pre-Cut Gasket", "Anti-Static Wrist Strap"],
+    "safety_warning": "Disconnect the battery FPC connector BEFORE unplugging or plugging the display flex. Hot-plugging a screen will blow the high-voltage backlight fuse.",
+    "steps": [
+      "Step 1: Perform a hard hardware reboot (Volume Up, Volume Down, hold Power for 15 seconds) to clear any GPU compositor deadlock or kernel display lock.",
+      "Step 2: Shine a high-intensity flashlight angled against the black screen. If faint app icons are visible, the display LCD/OLED is receiving data but the backlight circuit is blown.",
+      "Step 3: Heat display perimeter to 75C and slice through the waterproof adhesive bead with plastic picks, taking care to stay shallow (under 3mm) near flex cables.",
+      "Step 4: Unseat and inspect display FPC connectors with a loupe for bent pins, debris, or moisture corrosion; clean with 99.9% IPA and re-seat firmly until an audible click is felt.",
+      "Step 5: If green vertical lines or persistent ghost touches remain after re-seating, replace the entire digitizer and OLED assembly.",
+      "Step 6: Transfer display EEPROM serial data using a programmer tool (e.g. QianLi / JCID) to preserve TrueTone and ambient light calibration."
+    ]
+  },
+  "Performance & Thermal": {
+    "priority": "Moderate (System Stability & Longevity)",
+    "tools_required": ["Phase-Change Thermal Pad (PTM7950) or Premium Thermal Paste (8+ W/mK)", "Can of Compressed Air", "Soft ESD Brush", "Thermal Imaging Camera or Infrared Thermometer"],
+    "safety_warning": "Allow heatsinks and vapor chambers to cool to room temperature before disassembly. Never use conductive liquid metal on bare aluminum radiators.",
+    "steps": [
+      "Step 1: Boot device into Safe Mode or inspect background battery telemetry to identify runaway apps consuming disproportionate CPU cycles; uninstall rogue apps.",
+      "Step 2: Open terminal or diagnostic app (Geekbench / 3DMark) to monitor CPU core temperatures. A rapid spike to 95C within 15 seconds indicates total thermal paste dry-out.",
+      "Step 3: Disassemble cooling assembly; clean dried thermal compound from CPU die and copper heat pipe using 99.9% IPA and lint-free wipes.",
+      "Step 4: Use compressed air to blow out dust blankets from radiator copper fins and centrifugal blower fan blades.",
+      "Step 5: Apply a pea-sized dot of non-conductive thermal paste or pre-cut phase-change pad; re-torque heatsink screws evenly in cross-pattern order.",
+      "Step 6: Verify idle temperatures stabilize between 32C and 42C with silent fan acoustic profile."
+    ]
+  },
+  "Connectivity & Networking": {
+    "priority": "Moderate (Communications Restoral)",
+    "tools_required": ["Micro-Coaxial U.FL Cable Extraction Tool", "SIM Ejector Pin", "RF Multimeter Probe", "Plastic Spudger"],
+    "safety_warning": "Never bend or pinch miniature RF coaxial antenna leads; crimping will induce severe impedance mismatch and RF signal reflection.",
+    "steps": [
+      "Step 1: Reset Network Settings in operating system settings to flush corrupted DHCP leases, Bluetooth pairings, and APN profiles.",
+      "Step 2: Dial *#06# in the phone dialer. If the IMEI number fails to pop up or displays blank/unknown, the baseband processor (modem) or baseband PMIC is dead.",
+      "Step 3: Remove SIM card and clean gold contact pads with an eraser or alcohol swab; test with a known-good active carrier SIM.",
+      "Step 4: Disassemble housing and verify all miniature gold spring-grounding fingers make clean mechanical contact with the perimeter metal antenna bands.",
+      "Step 5: Inspect U.FL antenna cables connecting the bottom charging board to the upper motherboard; ensure connectors are snapped down squarely on their headers.",
+      "Step 6: In cases of dropped devices with no service, inspect logic board interposer perimeter for fractured solder joints requiring reballing."
+    ]
+  },
+  "Storage & Memory": {
+    "priority": "High (Data Preservation & Loss Prevention)",
+    "tools_required": ["USB 3.2 High-Speed Data Cable", "Computer with ADB / fastboot / 3uTools / Finder", "MicroSD Card Reader"],
+    "safety_warning": "Do not execute aggressive write benchmarks or factory resets if critical user data is unbacked. Low-storage bootloops can permanently trap data.",
+    "steps": [
+      "Step 1: Immediately connect device to a PC and initiate a full local backup before NAND flash space reaches absolute zero.",
+      "Step 2: Delete cached streaming media files (Telegram, WhatsApp, Spotify, TikTok cache) to recover at least 3GB of emergency buffer storage.",
+      "Step 3: If external MicroSD card is corrupted, mount card on a PC card reader and execute read-only recovery (chkdsk /f or PhotoRec) before attempting format.",
+      "Step 4: Check SMART / health status of internal storage via diagnostic ADB commands (eMMC/UFS health report: lifetime estimation).",
+      "Step 5: If the device is stuck in a storage bootloop, boot into Recovery Mode and apply an OTA update package with dirty-flash (retain user data) script.",
+      "Step 6: If internal NAND flash reports excessive bad blocks or fatal I/O errors, replace the logic board or execute NAND chip transplant."
+    ]
+  },
+  "Camera & Optical": {
+    "priority": "Moderate (Optical Subsystem Restoral)",
+    "tools_required": ["High-Power Optical Microscope / Loupe", "Lens Air Blower Bulb", "Microfiber Optical Lens Cloth", "Replacement OEM Camera Module"],
+    "safety_warning": "Never touch glass camera sensor dies or OIS floating lens elements with bare fingers. Fingerprint oils permanently etch anti-reflective coatings.",
+    "steps": [
+      "Step 1: Inspect the exterior camera lens cover glass for hairline fractures, deep scratches, or internal condensation droplets.",
+      "Step 2: Open Camera app and test each focal length (0.5x Ultra-Wide, 1x Main, 3x Telephoto) individually to isolate which discrete camera module is failing.",
+      "Step 3: If the camera buzzes, chatters, or vibrates continuously when opened, the OIS electromagnetic suspension is broken; replace the rear camera module.",
+      "Step 4: If autofocus hunts continuously and cannot lock on objects closer than 10cm, the voice coil motor (VCM) is jammed or electrically open.",
+      "Step 5: Disassemble device, disconnect camera FPC ribbons, and inspect socket pins for lint or bent contacts.",
+      "Step 6: Install fresh OEM camera module and run manufacturer sensor calibration utility (e.g. Apple System Configuration or Samsung Self-Repair Calibration)."
+    ]
+  },
+  "Audio & Microphones": {
+    "priority": "Moderate (Audio Communication Restoral)",
+    "tools_required": ["Ultra-Soft Horsehair Brush", "99.9% Isopropyl Alcohol", "Dental Pick / Fine Probe", "Replacement Speaker Module"],
+    "safety_warning": "Never poke deep into microphone holes with sharp needles or SIM ejector pins; you will puncture the waterproof Gore-Tex acoustic membrane.",
+    "steps": [
+      "Step 1: Inspect the earpiece receiver grille and bottom speaker acoustic channels under magnification for compacted earwax, makeup, or lint.",
+      "Step 2: Apply a single drop of 99.9% IPA to a stiff-bristled brush and gently scrub the exterior grille mesh; blot immediately with a microfiber cloth.",
+      "Step 3: Record voice memos using the native Voice Recorder app, then record video with front camera, and rear camera. This tests all 3 discrete microphones independently.",
+      "Step 4: If the bottom loudspeaker crackles or outputs zero sound despite clean mesh, remove the lower speaker enclosure and test coil continuity (normal resistance is 6-8 Ohms).",
+      "Step 5: Inspect headphone jack for pocket lint jamming the internal detection switch; extract lint with a modified plastic toothpick.",
+      "Step 6: If both microphones and speakers are completely disabled and voice memo record button is greyed out, re-solder or reball the Audio Codec IC."
+    ]
+  },
+  "OS & Software": {
+    "priority": "High (Operating System Restoration)",
+    "tools_required": ["Host PC (Windows/Mac/Linux)", "OEM USB Data Cable", "Recovery Software (Apple Configurator, Odin, Fastboot Tools)"],
+    "safety_warning": "Ensure device battery is charged to at least 50% before initiating firmware flashes. A power loss during bootloader write causes hard brick.",
+    "steps": [
+      "Step 1: Check physical side buttons; verify the power button is not mechanically stuck down in a continuous depression state.",
+      "Step 2: Attempt force restart: On iPhone, press Vol Up, press Vol Down, hold Side Key until logo appears. On Android, hold Vol Down + Power for 12 seconds.",
+      "Step 3: If stuck in bootloop, boot into Recovery Mode (Power + Vol Up) and select 'Wipe Cache Partition' (Android) to flush stale bytecode without data loss.",
+      "Step 4: Put device into DFU Mode (iOS) or Download Mode (Samsung Odin / Fastboot) and connect to host computer.",
+      "Step 5: Execute an in-place OS update (iOS: 'Update' in Finder; Android: Fastboot flashall without -w flag) to rewrite the system partition without wiping photos.",
+      "Step 6: If firmware flash fails at verification, check PC USB port, test an alternate OEM cable, and verify disk partition integrity."
+    ]
+  },
+  "Mobile Security & Malware": {
+    "priority": "Critical (Identity & Financial Data Protection)",
+    "tools_required": ["Known-Clean Computer", "Malwarebytes / Bitdefender Mobile", "ADB Console for App Inspection"],
+    "safety_warning": "Immediately disconnect device from Wi-Fi and remove SIM card to sever remote Command & Control (C2) communication channels.",
+    "steps": [
+      "Step 1: Boot device into Safe Mode. Safe mode prevents all third-party downloaded APKs from launching at startup.",
+      "Step 2: Navigate to Settings -> Apps -> Special App Access -> Device Admin Apps; revoke administrator privileges from any unknown or blank-named apps.",
+      "Step 3: Review Accessibility Services under Accessibility settings; immediately disable any unauthorized services with screen-reading permissions.",
+      "Step 4: Open Settings -> Apps and sort by installation date. Locate the suspicious or icon-less app (often named 'Settings', 'Update', or 'Chrome') and uninstall it.",
+      "Step 5: Open mobile browser settings, clear all browsing history, cookies, and cache; revoke notification permissions for all unfamiliar website URLs.",
+      "Step 6: If rootkit or banking trojan persistence is suspected, execute a full hardware factory data reset from recovery mode and change all banking passwords on a separate clean PC."
+    ]
+  },
+  "Physical Hardware & Sensors": {
+    "priority": "High (Structural & Moisture Remediation)",
+    "tools_required": ["Ultrasonic Cleaner Tank", "99.9% Electronic Grade IPA", "Anti-Static Nylon Gloves", "Multimeter with Micro-Point Probes", "Pre-Cut Rework Waterproof Gaskets"],
+    "safety_warning": "NEVER plug in a charger to a wet phone or use raw rice. Rice is hygroscopic on the surface only and deposits corrosive starch dust inside circuits.",
+    "steps": [
+      "Step 1: If liquid contact indicator (LCI) inside SIM slot is red, disconnect battery immediately to halt active electrolytic copper dissolution.",
+      "Step 2: Disassemble the entire device into bare logic board, daughterboard, and chassis components.",
+      "Step 3: Submerge the bare logic board in an ultrasonic cleaner filled with 99.9% electronic grade IPA; run 3-minute cavitation cycle to dislodge water under BGA chips.",
+      "Step 4: Dry the board thoroughly with warm air (60C) for 15 minutes and inspect components under microscope for green corrosion crust; scrape traces clean.",
+      "Step 5: Test tactile dome switches for click resistance. If sticky, clean with contact cleaner spray or replace the side button flex assembly.",
+      "Step 6: Reassemble device using fresh laser-cut die adhesive gaskets to restore factory IP68 dust and moisture ingress protection."
+    ]
+  }
+}

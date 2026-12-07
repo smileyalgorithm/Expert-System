@@ -1,0 +1,1802 @@
+[
+    {
+        "assertion_id":  "FACT_001",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Li-Ion Nominal Voltage",
+        "fact":  "Standard lithium-ion pouch cells operate at a nominal 3.82V to 3.87V with maximum charging ceiling of 4.35V to 4.45V."
+    },
+    {
+        "assertion_id":  "FACT_002",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Cutoff Voltage Limit",
+        "fact":  "Protection ICs cut off battery discharge at 2.5V to 3.0V to prevent irreversible copper shunt formation and permanent cell death."
+    },
+    {
+        "assertion_id":  "FACT_003",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Battery Cycle Life Threshold",
+        "fact":  "Modern lithium cells retain approximately 80% original capacity after 500 to 800 full charge-discharge cycles."
+    },
+    {
+        "assertion_id":  "FACT_004",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Swollen Pouch Gas Mechanism",
+        "fact":  "Gassing occurs due to electrolyte decomposition into ethylene, methane, and oxygen under thermal stress or overcharging."
+    },
+    {
+        "assertion_id":  "FACT_005",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Thermal Runaway Critical Temp",
+        "fact":  "Lithium battery internal thermal runaway initiates at approximately 130C when the polyethylene separator begins to melt."
+    },
+    {
+        "assertion_id":  "FACT_006",
+        "category":  "Battery \u0026 Power",
+        "subject":  "NTC Thermistor Tolerance",
+        "fact":  "Battery packs utilize a 10kOhm NTC thermistor to report cell core temperature with +/- 1C precision to the PMIC."
+    },
+    {
+        "assertion_id":  "FACT_007",
+        "category":  "Battery \u0026 Power",
+        "subject":  "USB Power Delivery (USB-PD)",
+        "fact":  "USB-PD standard negotiates dynamic voltages of 5V, 9V, 15V, and 20V at up to 5A via bidirectional CC logic lines."
+    },
+    {
+        "assertion_id":  "FACT_008",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Qualcomm Quick Charge (QC)",
+        "fact":  "Quick Charge protocols modulate D+ and D- data line voltages to request 9V or 12V from the switch-mode wall adapter."
+    },
+    {
+        "assertion_id":  "FACT_009",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Wireless Qi Inductive Standard",
+        "fact":  "Qi inductive charging operates at 105kHz to 205kHz resonant electromagnetic frequencies transferring 5W to 15W."
+    },
+    {
+        "assertion_id":  "FACT_010",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Battery Gas Gauge IC (HDQ/I2C)",
+        "fact":  "The gas gauge chip (e.g. BQ27546) monitors Coulomb-counting current shunts to calculate precise milliampere-hour (mAh) remaining."
+    },
+    {
+        "assertion_id":  "FACT_011",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Trickle Pre-Charge Phase",
+        "fact":  "Severely depleted cells below 3.0V are charged at 0.1C constant current until reaching 3.0V safe bulk charge threshold."
+    },
+    {
+        "assertion_id":  "FACT_012",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Constant Current / Constant Voltage (CC/CV)",
+        "fact":  "Charging executes in Constant Current (bulk phase) up to 4.2V, then shifts to Constant Voltage until current drops to 0.05C."
+    },
+    {
+        "assertion_id":  "FACT_013",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Tristar / Hydra IC Role",
+        "fact":  "In iPhone logic boards, the Tristar/Hydra IC authenticates accessories, routes USB lines, and gates the 5V VBUS intake."
+    },
+    {
+        "assertion_id":  "FACT_014",
+        "category":  "Battery \u0026 Power",
+        "subject":  "BMS Protection Circuit",
+        "fact":  "The Battery Management System board contains dual N-channel MOSFET switches that disconnect the cell during short circuits."
+    },
+    {
+        "assertion_id":  "FACT_015",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Internal Battery Resistance (IR)",
+        "fact":  "A healthy smartphone battery exhibits under 50mOhm internal resistance; degraded cells exceed 150mOhm causing voltage droop."
+    },
+    {
+        "assertion_id":  "FACT_016",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Charging Port Mechanical Wear",
+        "fact":  "USB-C ports are rated for a minimum of 10,000 insertion and extraction cycles before pin spring retention fatigue."
+    },
+    {
+        "assertion_id":  "FACT_017",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Parasitic Power Draw",
+        "fact":  "Normal device standby current consumption is under 5mA; parasitic leakage above 50mA rapidly drains the cell overnight."
+    },
+    {
+        "assertion_id":  "FACT_018",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Reverse Wireless Charging",
+        "fact":  "Reverse wireless charging flips the receiver H-bridge inverter to drive the internal Qi coil at 5W output."
+    },
+    {
+        "assertion_id":  "FACT_019",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Fast Charging Thermal Throttling",
+        "fact":  "Smartphones throttle fast charging from 65W down to 18W when internal battery sensor telemetry exceeds 40C."
+    },
+    {
+        "assertion_id":  "FACT_020",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Daughterboard Interconnect Ribbon",
+        "fact":  "The flexible printed circuit (FPC) connecting the lower charging dock to the main logic board carries VBUS and analog ground."
+    },
+    {
+        "assertion_id":  "FACT_021",
+        "category":  "Battery \u0026 Power",
+        "subject":  "PPS (Programmable Power Supply)",
+        "fact":  "USB-PD 3.0 PPS allows micro-adjustments in 20mV increments to minimize on-device buck regulator heat dissipation."
+    },
+    {
+        "assertion_id":  "FACT_022",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Battery Health Percentage Metric",
+        "fact":  "iOS and Android calculate battery health as (Current Full Charge Capacity / Factory Design Capacity) * 100."
+    },
+    {
+        "assertion_id":  "FACT_023",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Cold Temperature Chemistry Effect",
+        "fact":  "At temperatures below 0C, lithium ion mobility slows dramatically through the electrolyte, reducing instantaneous power output by 50%."
+    },
+    {
+        "assertion_id":  "FACT_024",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Dual-Cell Fast Charge Architecture",
+        "fact":  "Flagship 100W+ chargers charge two internal 3.85V cells in series at 10V/10A to circumvent single-cell thermal limits."
+    },
+    {
+        "assertion_id":  "FACT_025",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Solid-State Battery Advantages",
+        "fact":  "Solid-state electrolyte architectures eliminate flammable liquid solvents, allowing safe charging up to 60C without gassing."
+    },
+    {
+        "assertion_id":  "FACT_026",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Mainboard VDD_MAIN Voltage",
+        "fact":  "VDD_MAIN supplies primary power to system regulators, fluctuating dynamically between 3.6V and 4.2V depending on battery state."
+    },
+    {
+        "assertion_id":  "FACT_027",
+        "category":  "Battery \u0026 Power",
+        "subject":  "TVS Diode Overvoltage Clamping",
+        "fact":  "Transient Voltage Suppression (TVS) diodes on USB-C data pins clamp electrostatic discharge (ESD) spikes up to 15kV to ground."
+    },
+    {
+        "assertion_id":  "FACT_028",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Battery Pull-Tab Adhesive",
+        "fact":  "OEM battery retention utilizes elastomeric stretch-release acrylic strips that release holding tension when pulled horizontally."
+    },
+    {
+        "assertion_id":  "FACT_029",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Charging Dock Lint Contamination",
+        "fact":  "Compacted cotton lint prevents the 8.4mm USB-C male shell from engaging the internal retaining latch detents."
+    },
+    {
+        "assertion_id":  "FACT_030",
+        "category":  "Battery \u0026 Power",
+        "subject":  "Deep Over-Discharge Copper Shunt",
+        "fact":  "Leaving a lithium battery at 0V causes copper anode collectors to dissolve into the electrolyte, creating permanent short-circuit pins."
+    },
+    {
+        "assertion_id":  "FACT_031",
+        "category":  "Display \u0026 Touch",
+        "subject":  "OLED Subpixel Structure",
+        "fact":  "AMOLED displays utilize Pentile Diamond subpixel matrices with twice as many green subpixels as red or blue subpixels."
+    },
+    {
+        "assertion_id":  "FACT_032",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Capacitive Digitizer Mechanics",
+        "fact":  "Projected Capacitive Touch (PCT) grids detect electrostatic field distortion caused by the electrical conductivity of human skin."
+    },
+    {
+        "assertion_id":  "FACT_033",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Touch Sampling Rate Standard",
+        "fact":  "Modern mobile digitizers sample touch inputs at 240Hz to 360Hz, reporting finger coordinate updates every 2.7 to 4.1 milliseconds."
+    },
+    {
+        "assertion_id":  "FACT_034",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Chip-on-Flex (COF) Bonding",
+        "fact":  "Display driver ICs are bonded directly to polyimide flexible ribbons using Anisotropic Conductive Film (ACF) heat pressing."
+    },
+    {
+        "assertion_id":  "FACT_035",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display Refresh Rate Standards",
+        "fact":  "LTPO (Low-Temperature Polycrystalline Oxide) backplanes dynamically scale refresh rates from 1Hz up to 120Hz to conserve power."
+    },
+    {
+        "assertion_id":  "FACT_036",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Polarizing Filter Purpose",
+        "fact":  "Circular polarizers glued above OLED layers block ambient sun reflections that would otherwise wash out deep black levels."
+    },
+    {
+        "assertion_id":  "FACT_037",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display Backlight Driver Voltage",
+        "fact":  "LCD LED backlight strings require boost converters stepping up 3.7V battery voltage to 15V-24V constant current driving."
+    },
+    {
+        "assertion_id":  "FACT_038",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Indium Tin Oxide (ITO) Film",
+        "fact":  "The transparent electrode grid in touch screens is made from optically transparent, conductive Indium Tin Oxide sputtered on glass."
+    },
+    {
+        "assertion_id":  "FACT_039",
+        "category":  "Display \u0026 Touch",
+        "subject":  "PWM Dimming Frequency",
+        "fact":  "OLED screens control brightness via Pulse Width Modulation (PWM); low frequencies (240Hz) can cause eye fatigue and headaches."
+    },
+    {
+        "assertion_id":  "FACT_040",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Corning Gorilla Glass Ion Exchange",
+        "fact":  "Chemically strengthened glass immerses aluminosilicate glass into molten potassium salt baths to create surface compressive stress."
+    },
+    {
+        "assertion_id":  "FACT_041",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Touch Controller IC Protocol",
+        "fact":  "Touch ICs communicate with the application processor via high-speed SPI or I2C serial buses reporting multi-touch point arrays."
+    },
+    {
+        "assertion_id":  "FACT_042",
+        "category":  "Display \u0026 Touch",
+        "subject":  "True Tone / Ambient Color Sensor",
+        "fact":  "Multi-channel spectral ambient light sensors adjust display white balance CCT (Correlated Color Temperature) to ambient lighting."
+    },
+    {
+        "assertion_id":  "FACT_043",
+        "category":  "Display \u0026 Touch",
+        "subject":  "MIPI DSI Protocol",
+        "fact":  "Mobile Industry Processor Interface Display Serial Interface (MIPI DSI) transmits uncompressed pixel streams across 4 differential data lanes."
+    },
+    {
+        "assertion_id":  "FACT_044",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Dead Pixel vs Stuck Pixel",
+        "fact":  "A dead pixel is a permanently unpowered black subpixel; a stuck pixel is frozen permanently on Red, Green, or Blue due to transistor short."
+    },
+    {
+        "assertion_id":  "FACT_045",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Optical Clear Adhesive (OCA)",
+        "fact":  "OCA glue films bond outer cover glass to OLED substrates without refractive index boundaries, eliminating internal air reflection."
+    },
+    {
+        "assertion_id":  "FACT_046",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Green Line Display Defect",
+        "fact":  "A permanent vertical green line indicates electrical short-circuit in an individual column trace on the flexible OLED substrate."
+    },
+    {
+        "assertion_id":  "FACT_047",
+        "category":  "Display \u0026 Touch",
+        "subject":  "In-Cell vs Out-Cell Digitizers",
+        "fact":  "In-Cell integration embeds the capacitive touch sensors directly inside the LCD liquid crystal or OLED encapsulation layer."
+    },
+    {
+        "assertion_id":  "FACT_048",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display Backlight Fuse (FPC)",
+        "fact":  "A microscopic surface-mount fast-blow 0402 fuse protects the backlight driver IC from catching fire during screen ribbon shorts."
+    },
+    {
+        "assertion_id":  "FACT_049",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Touch ID / Optical Sensor Alignment",
+        "fact":  "Under-display optical fingerprint scanners require precise micro-collimator lens calibration to focus through OLED subpixel gaps."
+    },
+    {
+        "assertion_id":  "FACT_050",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Ultrasonic Biometric Principle",
+        "fact":  "Qualcomm 3D Sonic sensors emit 0.2mm acoustic ultrasonic pulses to map 3D ridges and pores of the human finger epidermis."
+    },
+    {
+        "assertion_id":  "FACT_051",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Ghost Touch Static Accumulation",
+        "fact":  "Poorly grounded aftermarket displays accumulate electrostatic surface charge, falsely triggering mutual capacitance sensor thresholds."
+    },
+    {
+        "assertion_id":  "FACT_052",
+        "category":  "Display \u0026 Touch",
+        "subject":  "OLED Blue Subpixel Lifetime",
+        "fact":  "Organic blue fluorophore and phosphor emitters have a half-life of 20,000 hours, significantly shorter than red and green emitters."
+    },
+    {
+        "assertion_id":  "FACT_053",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display HDR Peak Nit Ratings",
+        "fact":  "Flagship HDR mobile displays achieve 1,500 to 2,600 nits peak brightness for short durations within 10% APL (Average Picture Level)."
+    },
+    {
+        "assertion_id":  "FACT_054",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Force Touch / 3D Touch Sensors",
+        "fact":  "Piezoresistive strain gauges embedded below the backlight layer measure micrometric cover glass deflection under finger pressure."
+    },
+    {
+        "assertion_id":  "FACT_055",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Anti-Reflective Oleophobic Coating",
+        "fact":  "Fluoropolymer coatings applied via physical vapor deposition (PVD) repel fingerprint lipids and moisture with 115-degree water contact angle."
+    },
+    {
+        "assertion_id":  "FACT_056",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Screen Delamination Mechanics",
+        "fact":  "Exposure to heat and isopropyl alcohol dissolves OCA edge seals, causing liquid crystal leakage or rainbow discoloration borders."
+    },
+    {
+        "assertion_id":  "FACT_057",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display Gamma Curve Standards",
+        "fact":  "Mobile operating systems calibrate displays to the standard sRGB/DCI-P3 Gamma 2.2 transfer curve for color accuracy."
+    },
+    {
+        "assertion_id":  "FACT_058",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Liquid Crystal Response Time",
+        "fact":  "IPS LCD liquid crystal molecules twist in 4 to 8 milliseconds; OLED organic pixels switch states in under 0.1 milliseconds."
+    },
+    {
+        "assertion_id":  "FACT_059",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Display EEPROM Serialization",
+        "fact":  "Modern screens contain encrypted EEPROMs that pair serial numbers with the logic board, disabling TrueTone if swapped un-programmed."
+    },
+    {
+        "assertion_id":  "FACT_060",
+        "category":  "Display \u0026 Touch",
+        "subject":  "Digitizer Grounding Clips",
+        "fact":  "Spring-loaded copper grounding clips on screen flex ribbons contact the chassis frame to bleed off RF interference from LTE/5G antennas."
+    },
+    {
+        "assertion_id":  "FACT_061",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "SoC Junction Temp Safety",
+        "fact":  "ARM processor silicon junctions sustain safe operation up to 105C before triggering emergency hardware thermal trip."
+    },
+    {
+        "assertion_id":  "FACT_062",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Interface Material (TIM)",
+        "fact":  "Thermal paste fills microscopic air voids between the SoC heat spreader and copper vapor chamber, providing 5 to 12 W/mK conductivity."
+    },
+    {
+        "assertion_id":  "FACT_063",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Vapor Chamber Working Fluid",
+        "fact":  "Vapor chambers use vacuum-sealed deionized water that evaporates at low temperature, travels through wick pillars, and condenses."
+    },
+    {
+        "assertion_id":  "FACT_064",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "DVFS Governor Function",
+        "fact":  "Dynamic Voltage and Frequency Scaling (DVFS) algorithms adjust CPU clock speed and core voltage in real-time based on workload."
+    },
+    {
+        "assertion_id":  "FACT_065",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "big.LITTLE / DynamIQ Architecture",
+        "fact":  "Heterogeneous ARM SoCs cluster high-efficiency energy-saving cores with high-performance Prime/Big cores."
+    },
+    {
+        "assertion_id":  "FACT_066",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Graphite Heat Spreader Sheets",
+        "fact":  "Pyrolytic graphite sheets provide up to 1,500 W/mK in-plane thermal conductivity, spreading localized heat across the rear panel."
+    },
+    {
+        "assertion_id":  "FACT_067",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Throttling Stages",
+        "fact":  "Thermal mitigation steps down frequencies: first GPU clock reduction, then CPU Big-core throttling, and finally display dimming."
+    },
+    {
+        "assertion_id":  "FACT_068",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "LPDDR5X Memory Bandwidth",
+        "fact":  "Flagship LPDDR5X mobile RAM achieves up to 8,533 Mbps transfer speeds with dedicated low-power deep sleep self-refresh states."
+    },
+    {
+        "assertion_id":  "FACT_069",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Copper Heat Pipe Sintered Wick",
+        "fact":  "Sintered copper powder wicks utilize capillary pressure to return condensed cooling liquid back to the hot processor evaporator zone."
+    },
+    {
+        "assertion_id":  "FACT_070",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "SoC PoP (Package-on-Package)",
+        "fact":  "Smartphones stack the LPDDR RAM chip directly on top of the processor silicon using microscopic BGA micro-bumps to minimize trace length."
+    },
+    {
+        "assertion_id":  "FACT_071",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Governor Schedutil Algorithm",
+        "fact":  "Linux schedutil governor utilizes kernel CPU scheduler load tracking (PELT) to set CPU frequency without waiting for user-space daemons."
+    },
+    {
+        "assertion_id":  "FACT_072",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Paste Degradation",
+        "fact":  "Silicone-oil carrier fluids in thermal compound dry out over 2 to 3 years of thermal cycling, causing thermal resistance to triple."
+    },
+    {
+        "assertion_id":  "FACT_073",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Pump-Out Effect",
+        "fact":  "Thermal expansion differentials between silicon dies and copper coolers squeeze thermal paste out laterally over repeated heating cycles."
+    },
+    {
+        "assertion_id":  "FACT_074",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Laptop Centrifugal Blower RPM",
+        "fact":  "Centrifugal laptop blower fans spin between 2,000 RPM (silent idle) and 6,500 RPM (peak load), generating 25 to 45 dBA of acoustic noise."
+    },
+    {
+        "assertion_id":  "FACT_075",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Radiator Fin Spacing and Dust",
+        "fact":  "Heatsink copper fins spaced under 0.8mm apart act as particulate air filters, accumulating lint blankets that block airflow."
+    },
+    {
+        "assertion_id":  "FACT_076",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "CPU Die Hotspot vs Package Temp",
+        "fact":  "Individual CPU core hotspots can measure 15C to 20C higher than the integrated package temperature reported by the average sensor."
+    },
+    {
+        "assertion_id":  "FACT_077",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Skin Temperature Limit (IEC 62368)",
+        "fact":  "Consumer electronics regulations enforce maximum touchable exterior chassis temperatures of 48C for metal and 50C for plastic."
+    },
+    {
+        "assertion_id":  "FACT_078",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "NPU (Neural Processing Unit) Power",
+        "fact":  "Dedicated AI neural processing units execute matrix multiplication at 20 to 45 TOPS while consuming under 5W of power."
+    },
+    {
+        "assertion_id":  "FACT_079",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Leakage Current in Nanometer Nodes",
+        "fact":  "Sub-4nm silicon processes suffer increased quantum tunneling and subthreshold leakage current, elevating idle power draw when warm."
+    },
+    {
+        "assertion_id":  "FACT_080",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Under-Volting Stability Boundary",
+        "fact":  "Reducing core voltage by 50mV lowers thermal output significantly, but excessive undervolting causes arithmetic register bit-flips and kernel crashes."
+    },
+    {
+        "assertion_id":  "FACT_081",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Phase Change Thermal Pads",
+        "fact":  "Solid-to-liquid phase change materials (e.g. Honeywell PTM7950) melt at 45C to eliminate void air without suffering pump-out degradation."
+    },
+    {
+        "assertion_id":  "FACT_082",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Fluid Dynamic Fan Bearing (FDB)",
+        "fact":  "FDB fan shafts float on a pressurized microscopic layer of lubricating oil, reducing friction and extending bearing lifetime to 100,000 hours."
+    },
+    {
+        "assertion_id":  "FACT_083",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Zone Polling Interval",
+        "fact":  "Kernel thermal subroutines poll on-die thermistor arrays every 100 milliseconds to adjust fan PWM duty cycle and DVFS tiers."
+    },
+    {
+        "assertion_id":  "FACT_084",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Battery Charging Heat Dissipation",
+        "fact":  "Fast charging generates up to 3W of waste heat inside the phone chassis from lithium internal resistance and buck converter inefficiency."
+    },
+    {
+        "assertion_id":  "FACT_085",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Anisotropic Heat Spreading",
+        "fact":  "Synthetic graphite sheets possess high horizontal thermal conductivity (1,000 W/mK) but low perpendicular conductivity (15 W/mK)."
+    },
+    {
+        "assertion_id":  "FACT_086",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Passive Cooling Thermal Capacity",
+        "fact":  "Smartphones rely exclusively on passive conductive cooling to the frame, absorbing short 10W burst loads before saturating thermal capacity."
+    },
+    {
+        "assertion_id":  "FACT_087",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Mid-Frame Structural Heatsink",
+        "fact":  "Aluminum or magnesium mid-frames serve a dual purpose as structural chassis backbone and primary heatsink heat spreader."
+    },
+    {
+        "assertion_id":  "FACT_088",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Liquid Metal Thermal Interface",
+        "fact":  "Gallium-indium liquid metal alloys offer 73 W/mK thermal conductivity but are electrically conductive and corrode bare aluminum."
+    },
+    {
+        "assertion_id":  "FACT_089",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "RAM Bandwidth Bottlenecks",
+        "fact":  "High resolution gaming bottlenecks on memory bus saturation when CPU and GPU simultaneously contest the unified memory controller."
+    },
+    {
+        "assertion_id":  "FACT_090",
+        "category":  "Performance \u0026 Thermal",
+        "subject":  "Thermal Resistance (Theta-JA)",
+        "fact":  "Total thermal junction-to-ambient resistance measures the temperature rise of the silicon die per watt of electrical power consumed."
+    },
+    {
+        "assertion_id":  "FACT_091",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Wi-Fi 6 / 6E Frequencies",
+        "fact":  "Wi-Fi 6E expands orthogonal frequency-division multiple access (OFDMA) across 2.4GHz, 5GHz, and uncluttered 6GHz RF spectrum."
+    },
+    {
+        "assertion_id":  "FACT_092",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Bluetooth Low Energy (BLE) 5.3",
+        "fact":  "BLE 5.3 operates with sub-10 millisecond advertising intervals, connection subrating, and 2 Mbps high-throughput PHY modulation."
+    },
+    {
+        "assertion_id":  "FACT_093",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "MIMO Antenna Array Function",
+        "fact":  "Multiple-Input Multiple-Output (MIMO) antenna arrays use spatial multiplexing to transmit concurrent data streams over one channel."
+    },
+    {
+        "assertion_id":  "FACT_094",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "5G Sub-6 vs mmWave Bands",
+        "fact":  "Sub-6GHz 5G penetrates walls with broad coverage; mmWave (24GHz-40GHz) delivers gigabit speeds but is blocked by human hands or glass."
+    },
+    {
+        "assertion_id":  "FACT_095",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Baseband Processor Architecture",
+        "fact":  "The cellular baseband modem runs its own real-time operating system (RTOS) independently from the main Android/iOS application processor."
+    },
+    {
+        "assertion_id":  "FACT_096",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "SIM Card Electrical Interface",
+        "fact":  "Physical SIM cards communicate via ISO 7816 protocols across VCC (1.8V/3.0V), RST, CLK, and bidirectional serial I/O data lines."
+    },
+    {
+        "assertion_id":  "FACT_097",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "eSIM (Embedded SIM) Architecture",
+        "fact":  "eSIMs utilize an eUICC chip permanently soldered to the motherboard that cryptographically stores multiple carrier profiles."
+    },
+    {
+        "assertion_id":  "FACT_098",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "NFC Induction Coupling (13.56MHz)",
+        "fact":  "Near Field Communication uses magnetic induction between planar loops at 13.56MHz with active read distances under 4 centimeters."
+    },
+    {
+        "assertion_id":  "FACT_099",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "GNSS Multi-Constellation Support",
+        "fact":  "Modern mobile receivers track GPS (USA), GLONASS (Russia), Galileo (Europe), and BeiDou (China) concurrently on dual L1/L5 bands."
+    },
+    {
+        "assertion_id":  "FACT_100",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "U.FL Micro-Coaxial Connectors",
+        "fact":  "Sub-miniature RF coaxial patch cables transmit antenna signals with 50-ohm characteristic impedance and sub-0.5dB insertion loss."
+    },
+    {
+        "assertion_id":  "FACT_101",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Antenna Aperture Tuning",
+        "fact":  "Switched capacitors dynamically tune the physical antenna resonant frequency as fingers touch and detune exterior metal frame bands."
+    },
+    {
+        "assertion_id":  "FACT_102",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "RF Power Amplifier (PA) Heat",
+        "fact":  "Cellular transmit power amplifiers draw up to 2A from the battery under low signal conditions, radiating substantial heat."
+    },
+    {
+        "assertion_id":  "FACT_103",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Wi-Fi RSSI Signal Thresholds",
+        "fact":  "Signal strength above -65 dBm delivers full throughput; signals dropping below -80 dBm suffer packet loss and initiate roaming scans."
+    },
+    {
+        "assertion_id":  "FACT_104",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Ultra-Wideband (UWB) Precision",
+        "fact":  "UWB transceivers operate across 6.5GHz to 8.0GHz measuring Time-of-Flight (ToF) with 10-centimeter spatial location accuracy."
+    },
+    {
+        "assertion_id":  "FACT_105",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Baseband Power Management (BB-PMIC)",
+        "fact":  "A dedicated secondary PMIC provides clean, regulated low-noise power rails exclusively for the baseband processor and RF transceivers."
+    },
+    {
+        "assertion_id":  "FACT_106",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Bluetooth Audio Codecs",
+        "fact":  "Standard SBC audio compresses at 328 kbps; advanced LDAC and aptX HD codecs stream high-fidelity audio up to 990 kbps over Bluetooth."
+    },
+    {
+        "assertion_id":  "FACT_107",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Chassis Antenna Isolation Slots",
+        "fact":  "Plastic antenna injection bands divide metal phone frames into isolated resonant dipole and monopole antenna segments."
+    },
+    {
+        "assertion_id":  "FACT_108",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Wi-Fi / Bluetooth Shared 2.4GHz",
+        "fact":  "Because Wi-Fi and Bluetooth share 2.4GHz spectrum, time-division multiplexing arbitration prevents packet collision."
+    },
+    {
+        "assertion_id":  "FACT_109",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "IMEI Cryptographic Storage",
+        "fact":  "International Mobile Equipment Identity (IMEI) numbers are stored inside OTP (One-Time Programmable) secure memory fuses."
+    },
+    {
+        "assertion_id":  "FACT_110",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Airplane Mode Hardware State",
+        "fact":  "Airplane mode de-energizes the RF front-end modules, baseband transceiver, and satellite GNSS LNA amplifier circuits."
+    },
+    {
+        "assertion_id":  "FACT_111",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "RF Shielding Cans (Faraday Cages)",
+        "fact":  "Nickel-silver metal shielding frames soldered over RF components contain EMI emissions and shield sensitive low-noise amplifiers (LNAs)."
+    },
+    {
+        "assertion_id":  "FACT_112",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Carrier Aggregation (CA)",
+        "fact":  "LTE-Advanced and 5G aggregate multiple discrete frequency bands together into a single virtual channel to multiply data bandwidth."
+    },
+    {
+        "assertion_id":  "FACT_113",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Wi-Fi Roaming Thresholds",
+        "fact":  "Client devices initiate background 802.11k/v access point discovery scans when connection signal drops below -70 dBm."
+    },
+    {
+        "assertion_id":  "FACT_114",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "SAR (Specific Absorption Rate) Sensors",
+        "fact":  "Capacitive SAR sensors detect proximity to human tissue, automatically reducing RF transmit power by 3dB to comply with safety limits."
+    },
+    {
+        "assertion_id":  "FACT_115",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Dual SIM Dual Standby (DSDS)",
+        "fact":  "DSDS shares a single RF transceiver between two SIM profiles, suspending data on SIM 1 while an active voice call is handled on SIM 2."
+    },
+    {
+        "assertion_id":  "FACT_116",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "VoLTE (Voice over LTE)",
+        "fact":  "VoLTE packets voice data into IP frames over the LTE data bearer, replacing legacy 2G/3G circuit-switched fallback (CSFB)."
+    },
+    {
+        "assertion_id":  "FACT_117",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Bluetooth Frequency Hopping",
+        "fact":  "Adaptive Frequency Hopping (AFH) shifts transmission between 79 discrete 1MHz channels 1,600 times per second to evade Wi-Fi noise."
+    },
+    {
+        "assertion_id":  "FACT_118",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Hotspot Tethering NAT Translation",
+        "fact":  "Mobile hotspot functions execute Network Address Translation (NAT) and DHCP server daemons on the application processor."
+    },
+    {
+        "assertion_id":  "FACT_119",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Antenna Hand-Grip Attenuation",
+        "fact":  "Covering the primary bottom cellular antenna with human palm tissue can attenuate RF signal strength by 10dB to 15dB."
+    },
+    {
+        "assertion_id":  "FACT_120",
+        "category":  "Connectivity \u0026 Networking",
+        "subject":  "Qualcomm vs MediaTek RF Front-End",
+        "fact":  "Modern 5G RF front-ends integrate discrete Envelope Trackers (ET) that dynamically match PA supply voltage to RF waveform peaks."
+    },
+    {
+        "assertion_id":  "FACT_121",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "NAND Flash Cell Types",
+        "fact":  "Modern mobile storage uses TLC (Triple-Level Cell, 3 bits/cell) and QLC (4 bits/cell) 3D charge-trap NAND flash architectures."
+    },
+    {
+        "assertion_id":  "FACT_122",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "UFS 4.0 Transfer Speeds",
+        "fact":  "Universal Flash Storage (UFS) 4.0 delivers up to 4,200 MB/s sequential read and 2,800 MB/s sequential write over dual M-PHY lanes."
+    },
+    {
+        "assertion_id":  "FACT_123",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "NVMe Mobile Protocol",
+        "fact":  "Apple iOS devices utilize custom proprietary PCIe NVMe NAND controllers achieving sub-millisecond random 4K read latencies."
+    },
+    {
+        "assertion_id":  "FACT_124",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Flash Wear Leveling Algorithms",
+        "fact":  "Storage microcontrollers map logical block addresses (LBA) dynamically across physical blocks to distribute write cycles evenly."
+    },
+    {
+        "assertion_id":  "FACT_125",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "SLC Cache Buffer Mechanics",
+        "fact":  "NAND controllers operate a portion of multi-level cells in single-bit SLC mode as a high-speed write cache for burst file transfers."
+    },
+    {
+        "assertion_id":  "FACT_126",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "TRIM and Garbage Collection",
+        "fact":  "TRIM informs the flash controller of deleted file blocks, allowing background garbage collection to erase whole blocks before writes."
+    },
+    {
+        "assertion_id":  "FACT_127",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "LPDDR5 RAM Low Power Modes",
+        "fact":  "LPDDR5 memory drops voltage to 0.5V in Deep Sleep mode and gates clock signals during microsecond execution pauses."
+    },
+    {
+        "assertion_id":  "FACT_128",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "ZRAM Memory Compression",
+        "fact":  "Linux kernel ZRAM creates a compressed RAM block device, packing inactive memory pages by a 2:1 ratio to avoid swapping to flash."
+    },
+    {
+        "assertion_id":  "FACT_129",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "NAND Program/Erase (P/E) Cycles",
+        "fact":  "TLC 3D-NAND flash endurance is rated for approximately 1,000 to 3,000 Program/Erase cycles before oxide dielectric breakdown."
+    },
+    {
+        "assertion_id":  "FACT_130",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "APFS Copy-on-Write Architecture",
+        "fact":  "Apple File System (APFS) utilizes Copy-on-Write to clone files instantly by creating new metadata pointers without duplicating raw data."
+    },
+    {
+        "assertion_id":  "FACT_131",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "eMMC vs UFS Architecture",
+        "fact":  "eMMC uses a half-duplex parallel interface (read OR write); UFS uses full-duplex serial architecture enabling simultaneous read and write."
+    },
+    {
+        "assertion_id":  "FACT_132",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Out-of-Memory (OOM) Killer",
+        "fact":  "The kernel Low Memory Killer (LMK) evaluates process priority (oom_score_adj) to terminate background apps when RAM dips below watermarks."
+    },
+    {
+        "assertion_id":  "FACT_133",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "MicroSD UHS-I Bus Speeds",
+        "fact":  "UHS-I MicroSD cards operate at up to 104 MB/s (SDR104 mode) across a 4-bit parallel bus with 1.8V signaling."
+    },
+    {
+        "assertion_id":  "FACT_134",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Filesystem Inode Exhaustion",
+        "fact":  "A filesystem can run out of disk space if all available inode index pointers are exhausted, even if physical storage blocks remain free."
+    },
+    {
+        "assertion_id":  "FACT_135",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "SQLite Database Write-Ahead Logging",
+        "fact":  "Mobile apps utilize SQLite WAL (Write-Ahead Logging) mode, buffering changes in -wal journal files before committing to master db."
+    },
+    {
+        "assertion_id":  "FACT_136",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "NAND Flash Read Disturb",
+        "fact":  "Reading an address repeatedly without writing can induce voltage drift in neighboring unread cells, requiring ECC correction."
+    },
+    {
+        "assertion_id":  "FACT_137",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "LDPC (Low-Density Parity-Check)",
+        "fact":  "Modern storage controllers use LDPC forward error correction to decode marginal flash memory cell voltage states accurately."
+    },
+    {
+        "assertion_id":  "FACT_138",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "UFS Host Performance Booster (HPB)",
+        "fact":  "HPB caches the logical-to-physical address translation table inside system LPDDR RAM to eliminate NAND table lookup latency."
+    },
+    {
+        "assertion_id":  "FACT_139",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Storage Full File Corruption Risk",
+        "fact":  "When storage is 100% full, incomplete atomic file writes truncate app preferences, corrupting configuration plists and JSONs."
+    },
+    {
+        "assertion_id":  "FACT_140",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "MicroSD Read-Only Lock State",
+        "fact":  "MicroSD firmware locks the controller into permanent hardware read-only mode when write failure counts exceed safety thresholds."
+    },
+    {
+        "assertion_id":  "FACT_141",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "RAM Channel Interleaving",
+        "fact":  "Dual-channel and quad-channel memory architectures interleave address blocks across separate 16-bit sub-channels to double bandwidth."
+    },
+    {
+        "assertion_id":  "FACT_142",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Flash Memory Retention at High Temp",
+        "fact":  "Storing flash memory cells at elevated temperatures (60C+) accelerates electron charge leakage across the floating gate insulator."
+    },
+    {
+        "assertion_id":  "FACT_143",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "F2FS (Flash-Friendly File System)",
+        "fact":  "Android utilizes F2FS, a log-structured filesystem designed to align disk writes with the physical erase-block geometry of NAND."
+    },
+    {
+        "assertion_id":  "FACT_144",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Cold vs Warm App Launch Latency",
+        "fact":  "A cold launch reads raw binaries and assets from NAND storage; a warm launch retrieves the initialized application state from RAM."
+    },
+    {
+        "assertion_id":  "FACT_145",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "RAM Size vs Virtual Memory Page Size",
+        "fact":  "ARM64 architectures utilize 4KB standard or 16KB extended virtual memory page translation granularities."
+    },
+    {
+        "assertion_id":  "FACT_146",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Direct Memory Access (DMA)",
+        "fact":  "Storage and network controllers transfer data blocks directly into physical RAM buffers without burdening CPU execution registers."
+    },
+    {
+        "assertion_id":  "FACT_147",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "BGA Flash Ball Soldering Pitch",
+        "fact":  "Mobile UFS/eMMC chips utilize fine-pitch Ball Grid Array (BGA-153 or BGA-254) packages with 0.5mm solder ball spacing."
+    },
+    {
+        "assertion_id":  "FACT_148",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Write Amplification Factor (WAF)",
+        "fact":  "WAF measures (bytes written to flash / bytes requested by OS); high WAF occurs when fragmented random writes trigger block moves."
+    },
+    {
+        "assertion_id":  "FACT_149",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "Encryption at Rest (AES-XTS)",
+        "fact":  "Hardware cryptographic DMA engines encrypt all user storage blocks with 256-bit AES-XTS keys tied to the device Secure Enclave."
+    },
+    {
+        "assertion_id":  "FACT_150",
+        "category":  "Storage \u0026 Memory",
+        "subject":  "ECC Uncorrectable Bit Error Rate",
+        "fact":  "If bit errors exceed the LDPC error correction capability (e.g. \u003e100 bits per 1KB), the NAND returns a critical hardware I/O error."
+    },
+    {
+        "assertion_id":  "FACT_151",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "CMOS Image Sensor Photodiode",
+        "fact":  "Back-Illuminated (BSI) CMOS sensors place wiring layers beneath photodiodes, maximizing photon capture efficiency to 80%."
+    },
+    {
+        "assertion_id":  "FACT_152",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Voice Coil Motor (VCM) Autofocus",
+        "fact":  "VCM actuators utilize permanent magnets and electromagnetic wire coils to float the lens barrel on spring suspensions."
+    },
+    {
+        "assertion_id":  "FACT_153",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Optical Image Stabilization (OIS)",
+        "fact":  "OIS gyroscopes detect hand tremors 1,000 times per second, moving compensating lens elements via magnetic servos."
+    },
+    {
+        "assertion_id":  "FACT_154",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Sensor-Shift Stabilization",
+        "fact":  "Sensor-shift stabilization moves the lightweight image sensor itself rather than heavy lens elements, correcting along 5 axes."
+    },
+    {
+        "assertion_id":  "FACT_155",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "MIPI CSI-2 Camera Interface",
+        "fact":  "High-resolution camera sensors transmit RAW10/RAW12 pixel data across 4 differential CSI-2 lanes at up to 2.5 Gbps per lane."
+    },
+    {
+        "assertion_id":  "FACT_156",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Phase Detection Autofocus (PDAF)",
+        "fact":  "PDAF splits light entering opposing sides of the lens onto paired masked pixels, calculating phase difference to focus instantly."
+    },
+    {
+        "assertion_id":  "FACT_157",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "TrueDepth Dot Projector (VCSEL)",
+        "fact":  "Apple TrueDepth projects over 30,000 invisible infrared dots using a Vertical-Cavity Surface-Emitting Laser (VCSEL) array."
+    },
+    {
+        "assertion_id":  "FACT_158",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "ToF (Time-of-Flight) LIDAR Sensor",
+        "fact":  "Mobile LIDAR sensors measure the nanosecond travel time of reflected pulsed photon light to construct a 3D depth point cloud."
+    },
+    {
+        "assertion_id":  "FACT_159",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Infrared Cut-Off Filter (IR Cut)",
+        "fact":  "An optical glass filter placed before the sensor blocks 700nm+ infrared radiation that would otherwise distort visible color accuracy."
+    },
+    {
+        "assertion_id":  "FACT_160",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Periscope Telephoto Lens Prism",
+        "fact":  "Periscope zoom modules use a 90-degree reflective glass prism to lay telephoto optics horizontally across the phone chassis."
+    },
+    {
+        "assertion_id":  "FACT_161",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Rolling Shutter Distortion",
+        "fact":  "CMOS sensors read pixel lines sequentially from top to bottom; rapid object motion causes slanted geometric rolling shutter artifacts."
+    },
+    {
+        "assertion_id":  "FACT_162",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Quad-Bayer / Pixel Binning",
+        "fact":  "4-in-1 pixel binning merges adjacent 0.7-micron photodiode charge into virtual 1.4-micron super-pixels to improve low-light SNR."
+    },
+    {
+        "assertion_id":  "FACT_163",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Camera Module Cleanroom Assembly",
+        "fact":  "Camera sensor packaging executes in ISO Class 5 cleanrooms; a single 5-micron dust particle produces visible blurred image spots."
+    },
+    {
+        "assertion_id":  "FACT_164",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Motorcycle Vibration OIS Damage",
+        "fact":  "High-amplitude engine vibrations at 100Hz to 500Hz resonate with OIS suspension springs, permanently fracturing voice coils."
+    },
+    {
+        "assertion_id":  "FACT_165",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Image Signal Processor (ISP) Pipelines",
+        "fact":  "The ISP performs hardware demosaicing, bad pixel replacement, lens shading correction, and multi-frame HDR synthesis."
+    },
+    {
+        "assertion_id":  "FACT_166",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Lens Aperture f-Number Physics",
+        "fact":  "A wider aperture (e.g. f/1.6 vs f/2.4) doubles light gathering area, reducing required exposure time and sensor ISO gain noise."
+    },
+    {
+        "assertion_id":  "FACT_167",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Camera LDO Voltage Regulators",
+        "fact":  "Dedicated Low-Dropout (LDO) regulators supply ultra-clean analog 2.8V power with under 10uV RMS noise to eliminate image banding."
+    },
+    {
+        "assertion_id":  "FACT_168",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Laser Autofocus Sensor (ST VL53)",
+        "fact":  "Time-of-flight laser autofocus diodes pulse 940nm Class 1 eye-safe infrared light to calculate distance up to 2 meters."
+    },
+    {
+        "assertion_id":  "FACT_169",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Plastic Aspherical Lens Elements",
+        "fact":  "Mobile camera lens stacks utilize 6 or 7 molded plastic (COP) aspherical elements to correct chromatic aberration."
+    },
+    {
+        "assertion_id":  "FACT_170",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Sapphire Crystal Lens Cover",
+        "fact":  "Camera protective glass utilizes synthetic sapphire crystal (Mohs hardness 9) to resist scratching from ambient quartz sand."
+    },
+    {
+        "assertion_id":  "FACT_171",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Electronic Image Stabilization (EIS)",
+        "fact":  "EIS utilizes software motion vectors and gyroscope data to crop and transform video frames digitally in real-time."
+    },
+    {
+        "assertion_id":  "FACT_172",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Camera I2C Control Bus",
+        "fact":  "Camera configuration registers (exposure, ISO gain, VCM position) are programmed via standard 400kHz or 1MHz I2C/I3C serial buses."
+    },
+    {
+        "assertion_id":  "FACT_173",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Macro Photography Focus Travel",
+        "fact":  "Macro focus requires the VCM actuator to push the entire lens stack forward by up to 0.8mm from its infinity baseline position."
+    },
+    {
+        "assertion_id":  "FACT_174",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Flicker Sensor (Ambient Light)",
+        "fact":  "Optical flicker sensors detect 50Hz and 60Hz AC lighting cycles, allowing the ISP to calibrate shutter speed and avoid dark bands."
+    },
+    {
+        "assertion_id":  "FACT_175",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Dual-Tone LED Flash Calibration",
+        "fact":  "Camera flashes combine cool white (6000K) and warm amber (2700K) LEDs, adjusting relative current to match scene color temperature."
+    },
+    {
+        "assertion_id":  "FACT_176",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Thermal Hot Pixels",
+        "fact":  "Extended sensor exposure under high temperature causes leakage current to saturate individual pixels, creating bright white spots."
+    },
+    {
+        "assertion_id":  "FACT_177",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Front Selfie Fixed Focus vs AF",
+        "fact":  "Budget front cameras use fixed-focus lenses tuned to arm-length hyperfocal distance (50cm); flagship modules integrate micro-AF."
+    },
+    {
+        "assertion_id":  "FACT_178",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Optical Flare and Anti-Glare Coatings",
+        "fact":  "Nanometer-thick anti-reflective dielectric coatings on glass elements reduce internal bounce flare and ghost reflections."
+    },
+    {
+        "assertion_id":  "FACT_179",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Camera EEPROM Calibration Data",
+        "fact":  "Every camera module contains factory calibration tables (lens shading, optical center, OIS offset) stored on a micro-EEPROM."
+    },
+    {
+        "assertion_id":  "FACT_180",
+        "category":  "Camera \u0026 Optical",
+        "subject":  "Color Filter Array (Bayer Pattern)",
+        "fact":  "A microscopic mosaic of red, green, and blue polymer filters positioned directly above each photodiode separates color channels."
+    },
+    {
+        "assertion_id":  "FACT_181",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "MEMS Microphone Operating Principle",
+        "fact":  "Micro-Electro-Mechanical Systems (MEMS) microphones contain a flexible silicon diaphragm suspended over a perforated backplate."
+    },
+    {
+        "assertion_id":  "FACT_182",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "SmartPA Audio Amplifier IC",
+        "fact":  "Smart Power Amplifiers boost battery voltage up to 12V dynamically while monitoring voice-coil temperature and excursion."
+    },
+    {
+        "assertion_id":  "FACT_183",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Acoustic Speaker Enclosure Volume",
+        "fact":  "Smartphone bottom speakers utilize sealed plastic acoustic back-cavities filled with zeolite beads to simulate larger bass resonance."
+    },
+    {
+        "assertion_id":  "FACT_184",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Top Earpiece Dual-Functionality",
+        "fact":  "The top receiver acts as a low-power earpiece against the ear and switches to high-power stereo speaker mode during media playback."
+    },
+    {
+        "assertion_id":  "FACT_185",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "3.5mm TRRS Connector Pinout",
+        "fact":  "Standard CTIA 3.5mm headphone jacks wire Tip=Left, Ring1=Right, Ring2=Ground, and Sleeve=Microphone/Control button."
+    },
+    {
+        "assertion_id":  "FACT_186",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Active Noise Cancellation (ANC) Mics",
+        "fact":  "Devices utilize 2 or 3 microphones: a primary voice mic at the bottom, and noise-cancelling mics at the top and rear to invert ambient noise."
+    },
+    {
+        "assertion_id":  "FACT_187",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Digital-to-Analog Converter (DAC)",
+        "fact":  "Audio DACs convert 24-bit/192kHz pulse-code modulation (PCM) digital bitstreams into smooth continuous analog voltage waveforms."
+    },
+    {
+        "assertion_id":  "FACT_188",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Audio Codec IC Logic Board Role",
+        "fact":  "Audio codec chips (e.g. Cirrus Logic CS42L75) centralize multi-channel I2S audio routing, ADC recording, and headphone output."
+    },
+    {
+        "assertion_id":  "FACT_189",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "I2S Serial Audio Protocol",
+        "fact":  "Integrated Interchip Sound (I2S) bus transmits digital audio across three lines: Continuous Serial Clock (SCK), Word Select (WS), and Data."
+    },
+    {
+        "assertion_id":  "FACT_190",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Speaker Voice Coil Overheating",
+        "fact":  "Continuous peak audio playback at high ambient temperatures can melt the insulating polyurethane enamel coating on voice coil copper wire."
+    },
+    {
+        "assertion_id":  "FACT_191",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Hydrophobic Acoustic Mesh Gaskets",
+        "fact":  "Microphone and speaker ports are sealed with porous ePTFE (expanded polytetrafluoroethylene) membranes that allow air passage while blocking water."
+    },
+    {
+        "assertion_id":  "FACT_192",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Ferrous Debris Ingress in Speakers",
+        "fact":  "Strong neodymium permanent magnets in micro-speakers attract airborne iron filings through protective grilles, puncturing the diaphragm."
+    },
+    {
+        "assertion_id":  "FACT_193",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "iPhone Audio IC Loop Disease",
+        "fact":  "iPhone 7/7 Plus models suffered fractured solder pads under the C12 pad of the audio IC due to chassis flexion stress."
+    },
+    {
+        "assertion_id":  "FACT_194",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Headphone Impedance Sensing",
+        "fact":  "Modern audio DACs pulse test signals to measure headphone coil load, automatically switching between 16-ohm low gain and 300-ohm high gain."
+    },
+    {
+        "assertion_id":  "FACT_195",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Wind Noise Suppression Algorithms",
+        "fact":  "Dual microphone DSP algorithms calculate phase differences between microphones to detect turbulent air vortices and suppress wind roar."
+    },
+    {
+        "assertion_id":  "FACT_196",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Microphone Acoustic Port Obstruction",
+        "fact":  "A 50% blockage of the sub-millimeter bottom microphone hole degrades low-frequency sensitivity and attenuates caller volume by 12dB."
+    },
+    {
+        "assertion_id":  "FACT_197",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Audio Latency in Round-Trip Processing",
+        "fact":  "Android audio pipeline latency ranges from 15ms to 40ms; iOS low-latency CoreAudio pipelines achieve sub-10ms round-trip latency."
+    },
+    {
+        "assertion_id":  "FACT_198",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Class-D Amplifier Efficiency",
+        "fact":  "Mobile audio power amplifiers operate in Class-D switching mode, achieving 90%+ electrical efficiency to conserve battery power."
+    },
+    {
+        "assertion_id":  "FACT_199",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Sidetone Audio Feedback",
+        "fact":  "Phone call audio pipelines mix an attenuated copy of the user\u0027s own microphone input back into their earpiece so they can hear themselves speak."
+    },
+    {
+        "assertion_id":  "FACT_200",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Ultrasonic Proximity Sensing via Audio",
+        "fact":  "Some devices eliminate optical proximity sensors by emitting inaudible 20kHz acoustic chirps from the earpiece to detect head reflection."
+    },
+    {
+        "assertion_id":  "FACT_201",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Piezoelectric Bone Conduction",
+        "fact":  "Alternative receiver modules vibrate the display glass directly via piezoelectric ceramics to transmit sound waves to the inner ear."
+    },
+    {
+        "assertion_id":  "FACT_202",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Earwax Mesh Contamination",
+        "fact":  "Human cerumen (earwax) contains fatty lipids that dry and form an acoustic barrier inside receiver grilles, reducing sound pressure by 20dB."
+    },
+    {
+        "assertion_id":  "FACT_203",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Acoustic Echo Cancellation (AEC)",
+        "fact":  "During speakerphone calls, DSP echo cancellation subtracts the known loudspeaker audio stream from the microphone input to eliminate howling feedback."
+    },
+    {
+        "assertion_id":  "FACT_204",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Mylar vs Aluminum Speaker Diaphragms",
+        "fact":  "Micro-loudspeakers utilize corrugated biaxially-oriented polyethylene terephthalate (BoPET/Mylar) domes for lightweight transient response."
+    },
+    {
+        "assertion_id":  "FACT_205",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Analog Microphone PDM Interface",
+        "fact":  "Modern digital MEMS microphones output 1-bit Pulse Density Modulation (PDM) streams sampled at high frequency (1MHz to 3MHz)."
+    },
+    {
+        "assertion_id":  "FACT_206",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Speaker Back-EMF Current Sensing",
+        "fact":  "SmartPA chips measure back-electromotive force (Back-EMF) from the voice coil in real time to calculate dynamic speaker excursion limits."
+    },
+    {
+        "assertion_id":  "FACT_207",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Sample Rate Conversion (SRC) Jitter",
+        "fact":  "Mismatched clock domains between Bluetooth codecs (44.1kHz) and system mixers (48kHz) induce audio buffer under-runs and clicks."
+    },
+    {
+        "assertion_id":  "FACT_208",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Audio Jack Insertion Mechanical Switch",
+        "fact":  "A grounded mechanical spring contact inside the 3.5mm jack disconnects upon plug insertion, signaling the audio codec to mute loudspeakers."
+    },
+    {
+        "assertion_id":  "FACT_209",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Spatial Audio Gyro Tracking",
+        "fact":  "Headphones with 6-axis IMUs report head rotation angles to the host device, recalculating binaural HRTF filters to lock virtual soundstages in space."
+    },
+    {
+        "assertion_id":  "FACT_210",
+        "category":  "Audio \u0026 Microphones",
+        "subject":  "Total Harmonic Distortion (THD+N)",
+        "fact":  "High-fidelity mobile audio outputs maintain Total Harmonic Distortion plus Noise (THD+N) below 0.005% across the 20Hz-20kHz band."
+    },
+    {
+        "assertion_id":  "FACT_211",
+        "category":  "OS \u0026 Software",
+        "subject":  "Secure Boot Chain Architecture",
+        "fact":  "Secure boot verifies cryptographic RSA/ECDSA digital signatures starting from unalterable hardware Boot ROM up to the kernel."
+    },
+    {
+        "assertion_id":  "FACT_212",
+        "category":  "OS \u0026 Software",
+        "subject":  "Linux Kernel init / launchd",
+        "fact":  "Upon mounting the root filesystem, the kernel spawns Process ID 1 (init on Android, launchd on iOS) to manage all background daemons."
+    },
+    {
+        "assertion_id":  "FACT_213",
+        "category":  "OS \u0026 Software",
+        "subject":  "Fastboot / Bootloader Protocol",
+        "fact":  "Fastboot protocol operates over USB in pre-boot states, allowing direct partition flashing (boot, recovery, system) on unlocked devices."
+    },
+    {
+        "assertion_id":  "FACT_214",
+        "category":  "OS \u0026 Software",
+        "subject":  "Apple DFU (Device Firmware Upgrade)",
+        "fact":  "DFU mode is hardcoded into the read-only SecureROM silicon; it accepts signed IPSW restores even if the iOS operating system is completely destroyed."
+    },
+    {
+        "assertion_id":  "FACT_215",
+        "category":  "OS \u0026 Software",
+        "subject":  "Android A/B Seamless Updates",
+        "fact":  "A/B partitioning maintains two complete sets of boot, system, and vendor slots; OTA updates flash the inactive slot in the background."
+    },
+    {
+        "assertion_id":  "FACT_216",
+        "category":  "OS \u0026 Software",
+        "subject":  "Kernel Panic vs System Freeze",
+        "fact":  "A kernel panic halts execution instantly upon fatal unhandled exceptions; a freeze occurs when user-space graphics compositors deadlock."
+    },
+    {
+        "assertion_id":  "FACT_217",
+        "category":  "OS \u0026 Software",
+        "subject":  "Android ART (Android Runtime)",
+        "fact":  "ART compiles bytecode ahead-of-time (AOT) and just-in-time (JIT), optimizing profile-guided execution during device idle charging."
+    },
+    {
+        "assertion_id":  "FACT_218",
+        "category":  "OS \u0026 Software",
+        "subject":  "iOS Sandbox / App Isolation",
+        "fact":  "iOS runs every application inside a strict containerized sandbox, forbidding cross-app filesystem access without explicit shared entitlements."
+    },
+    {
+        "assertion_id":  "FACT_219",
+        "category":  "OS \u0026 Software",
+        "subject":  "Windows BSOD Bugcheck Stop Codes",
+        "fact":  "Windows Blue Screens display specific stop codes (e.g. CRITICAL_PROCESS_DIED, MEMORY_MANAGEMENT) citing the offending driver."
+    },
+    {
+        "assertion_id":  "FACT_220",
+        "category":  "OS \u0026 Software",
+        "subject":  "SELinux (Security-Enhanced Linux)",
+        "fact":  "Android enforces mandatory access control (MAC) policies via SELinux, blocking unauthorized privilege escalation even for root users."
+    },
+    {
+        "assertion_id":  "FACT_221",
+        "category":  "OS \u0026 Software",
+        "subject":  "Corrupted Dalvik/ART Cache Bootloop",
+        "fact":  "Corrupted pre-compiled oat/dex cache files cause Zygote to crash continuously during system server fork initialization."
+    },
+    {
+        "assertion_id":  "FACT_222",
+        "category":  "OS \u0026 Software",
+        "subject":  "FRP (Factory Reset Protection)",
+        "fact":  "Google FRP requires the original Google account credentials after recovery-mode wipes, checking persistent cryptographic tokens."
+    },
+    {
+        "assertion_id":  "FACT_223",
+        "category":  "OS \u0026 Software",
+        "subject":  "Apple Activation Lock",
+        "fact":  "Activation Lock stores the device IMEI/Serial hash on Apple activation servers, locking the device if erased without Apple ID sign-out."
+    },
+    {
+        "assertion_id":  "FACT_224",
+        "category":  "OS \u0026 Software",
+        "subject":  "Over-The-Air (OTA) Delta Packages",
+        "fact":  "Delta updates include binary diffs (patch blocks) rather than whole system images, reducing download sizes from 4GB to 500MB."
+    },
+    {
+        "assertion_id":  "FACT_225",
+        "category":  "OS \u0026 Software",
+        "subject":  "Dynamic System Updates (DSU)",
+        "fact":  "Android DSU allows installing and booting temporary Generic System Images (GSI) from RAM without overwriting original storage partitions."
+    },
+    {
+        "assertion_id":  "FACT_226",
+        "category":  "OS \u0026 Software",
+        "subject":  "Safe Mode Diagnostic Boot",
+        "fact":  "Booting into Safe Mode disables all third-party downloaded applications, isolating whether crashes stem from user apps or the OS."
+    },
+    {
+        "assertion_id":  "FACT_227",
+        "category":  "OS \u0026 Software",
+        "subject":  "Watchdog Timer Hardware Reset",
+        "fact":  "Hardware watchdog timers require the operating system to send periodic keepalive pings; a locked CPU triggers an automatic hard reboot."
+    },
+    {
+        "assertion_id":  "FACT_228",
+        "category":  "OS \u0026 Software",
+        "subject":  "Battery Gas Gauge Calibration Desync",
+        "fact":  "Corrupted battery statistics profiles lead to premature shutdowns when the OS reads 0% while the physical cell holds 3.7V."
+    },
+    {
+        "assertion_id":  "FACT_229",
+        "category":  "OS \u0026 Software",
+        "subject":  "Baseband Modem Crash Dumps",
+        "fact":  "If the cellular modem RTOS crashes, the host application processor records a baseband panic log and cycles modem power lines."
+    },
+    {
+        "assertion_id":  "FACT_230",
+        "category":  "OS \u0026 Software",
+        "subject":  "System Webview Shared Component",
+        "fact":  "Android System Webview renders web content inside third-party apps; a bug in Webview crashes all applications displaying embedded web frames."
+    },
+    {
+        "assertion_id":  "FACT_231",
+        "category":  "OS \u0026 Software",
+        "subject":  "Recovery Mode Recovery Partition",
+        "fact":  "The recovery partition boots a minimal standalone Linux kernel and ramdisk to execute factory resets and cryptographic ZIP flashes."
+    },
+    {
+        "assertion_id":  "FACT_232",
+        "category":  "OS \u0026 Software",
+        "subject":  "File-Based Encryption (FBE)",
+        "fact":  "Modern mobile operating systems encrypt individual files with separate keys tied to the user lockscreen credentials (Credential Storage)."
+    },
+    {
+        "assertion_id":  "FACT_233",
+        "category":  "OS \u0026 Software",
+        "subject":  "Dynamic RAM Swapping (Virtual RAM)",
+        "fact":  "OEM Virtual RAM features expand physical RAM by allocating 2GB to 8GB of flash storage as a pagefile, increasing app retention."
+    },
+    {
+        "assertion_id":  "FACT_234",
+        "category":  "OS \u0026 Software",
+        "subject":  "Logcat and Console Logging",
+        "fact":  "Android logcat and macOS Unified Logging capture real-time system events, warnings, stack traces, and uncaught fatal exceptions."
+    },
+    {
+        "assertion_id":  "FACT_235",
+        "category":  "OS \u0026 Software",
+        "subject":  "Bootloop Caused by Stuck Button",
+        "fact":  "A mechanically depressed power button continuously shorts the PMIC PWR_KEY line, triggering a hardware reboot loop every 5 seconds."
+    },
+    {
+        "assertion_id":  "FACT_236",
+        "category":  "OS \u0026 Software",
+        "subject":  "Partition Table (GPT) Corruption",
+        "fact":  "GUID Partition Table (GPT) corruption prevents the bootloader from locating the boot or dtbo partitions, resulting in a hard brick."
+    },
+    {
+        "assertion_id":  "FACT_237",
+        "category":  "OS \u0026 Software",
+        "subject":  "Firmware Signature RSA Verification",
+        "fact":  "Bootloaders verify firmware cryptographic signatures against public keys burned into write-once silicon eFuses during manufacturing."
+    },
+    {
+        "assertion_id":  "FACT_238",
+        "category":  "OS \u0026 Software",
+        "subject":  "RAM Page Corruption (Bit-Flip)",
+        "fact":  "Cosmic rays or failing RAM cells cause memory bit-flips; if hitting kernel page tables, the MMU faults and reboots the system."
+    },
+    {
+        "assertion_id":  "FACT_239",
+        "category":  "OS \u0026 Software",
+        "subject":  "Google Play Services Dependency",
+        "fact":  "Core Android framework features (push notifications, geolocation, safety verification) rely on background Google Play Services APKs."
+    },
+    {
+        "assertion_id":  "FACT_240",
+        "category":  "OS \u0026 Software",
+        "subject":  "iOS SpringBoard Crashes",
+        "fact":  "SpringBoard manages the iOS home screen and window server; fatal SpringBoard exceptions trigger a quick respring rather than full reboot."
+    },
+    {
+        "assertion_id":  "FACT_241",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Android APK Sideloading Attack Vector",
+        "fact":  "Enabling \u0027Install Unknown Apps\u0027 bypasses Play Protect security scans, permitting installation of malicious repackaged binaries."
+    },
+    {
+        "assertion_id":  "FACT_242",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Accessibility Service Abuse",
+        "fact":  "Malicious apps trick users into granting Accessibility permissions to log keystrokes, read screen contents, and auto-click dialogues."
+    },
+    {
+        "assertion_id":  "FACT_243",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Overlay / Tapjacking Exploit",
+        "fact":  "Malware draws a transparent or deceptive window over banking apps (SYSTEM_ALERT_WINDOW) to steal typed credentials."
+    },
+    {
+        "assertion_id":  "FACT_244",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Mobile Cryptomining Signatures",
+        "fact":  "Crypto-draining malware runs multithreaded WebAssembly or C scripts in hidden webviews, driving CPU cores to 100% continuously."
+    },
+    {
+        "assertion_id":  "FACT_245",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Adware Auto-Clicking Fraud",
+        "fact":  "Ad-fraud trojans simulate invisible user clicks on hidden background advertisements, generating unauthorized advertiser revenue."
+    },
+    {
+        "assertion_id":  "FACT_246",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Rogue VPN and Proxy Profiles",
+        "fact":  "Malicious network profiles route device traffic through remote proxy servers to intercept unencrypted HTTP tokens and DNS requests."
+    },
+    {
+        "assertion_id":  "FACT_247",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Play Integrity / SafetyNet API",
+        "fact":  "Play Integrity evaluates hardware-backed attestation to check whether the bootloader is locked and the OS build is certified."
+    },
+    {
+        "assertion_id":  "FACT_248",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Root / Jailbreak Detection Vectors",
+        "fact":  "Banking apps detect compromised environments by probing for su binaries, Magisk sockets, Cydia substrate, or modified mount flags."
+    },
+    {
+        "assertion_id":  "FACT_249",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "SMS Interception Banking Trojan",
+        "fact":  "Malware acquiring RECEIVE_SMS permissions intercepts two-factor authentication (2FA) verification codes before the user sees them."
+    },
+    {
+        "assertion_id":  "FACT_250",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Notification Listener Abuse",
+        "fact":  "Malware obtaining Notification Access reads incoming WhatsApp, banking, and email push notifications to exfiltrate one-time passwords."
+    },
+    {
+        "assertion_id":  "FACT_251",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Stalkerware Exfiltration Behavior",
+        "fact":  "Commercial stalkerware disguises as a system utility (e.g. \u0027System Service\u0027), periodically uploading GPS logs and photos to cloud servers."
+    },
+    {
+        "assertion_id":  "FACT_252",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Privilege Escalation Kernel Exploits",
+        "fact":  "Advanced persistent threats exploit zero-day vulnerabilities in kernel drivers (e.g. Mali GPU or binder) to escape app sandboxes."
+    },
+    {
+        "assertion_id":  "FACT_253",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Fake Antivirus Scams",
+        "fact":  "Deceptive web notifications simulate vibrating virus alert popups, tricking users into downloading malicious cleaning utilities."
+    },
+    {
+        "assertion_id":  "FACT_254",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Device Admin Permission Lockout",
+        "fact":  "Malware requesting Device Administrator rights prevents the user from uninstalling the application through standard settings menus."
+    },
+    {
+        "assertion_id":  "FACT_255",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Bootkit / Rootkit Persistence",
+        "fact":  "Advanced malware flashes modified boot partitions with backdoors that survive complete factory resets via recovery."
+    },
+    {
+        "assertion_id":  "FACT_256",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Zero-Click Pegasus Spyware",
+        "fact":  "Pegasus exploits iMessage image-parsing libraries (JBIG2/CoreGraphics) to execute code upon message delivery with zero user action."
+    },
+    {
+        "assertion_id":  "FACT_257",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "App Cloner Account Hijacking",
+        "fact":  "Malicious cloned social apps harvest session cookies and authentication tokens by injecting hooked libraries into the app memory."
+    },
+    {
+        "assertion_id":  "FACT_258",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Dangerous Runtime Permissions",
+        "fact":  "Critical Android runtime permissions include READ_CONTACTS, ACCESS_FINE_LOCATION, RECORD_AUDIO, and READ_EXTERNAL_STORAGE."
+    },
+    {
+        "assertion_id":  "FACT_259",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Hardcoded Command \u0026 Control (C2)",
+        "fact":  "Mobile trojans communicate with remote C2 servers via encrypted HTTPS or Telegram Bot APIs to download secondary payload modules."
+    },
+    {
+        "assertion_id":  "FACT_260",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Phishing Configuration Profiles",
+        "fact":  "Malicious iOS .mobileconfig profiles install unauthorized root certificates (CA), enabling SSL/TLS decryption of bank traffic."
+    },
+    {
+        "assertion_id":  "FACT_261",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Dynamic Code Loading (DCL)",
+        "fact":  "Malware bypasses app store static analysis by submitting a benign shell APK that later downloads and executes encrypted DEX files."
+    },
+    {
+        "assertion_id":  "FACT_262",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Clipboard Hijacking Trojans",
+        "fact":  "Crypto-clippers monitor system clipboard buffers; when a cryptocurrency address is copied, they replace it with the attacker address."
+    },
+    {
+        "assertion_id":  "FACT_263",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Secure Enclave / TrustZone Role",
+        "fact":  "Hardware-isolated ARM TrustZone executes secure operations (fingerprint matching, crypto keys), completely isolated from Android OS."
+    },
+    {
+        "assertion_id":  "FACT_264",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "SIM Swapping Mechanics",
+        "fact":  "Attackers bribe carrier staff or social-engineer customer support into porting a victim phone number to an attacker-controlled SIM."
+    },
+    {
+        "assertion_id":  "FACT_265",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "App Tampering / Repackaging",
+        "fact":  "Adversaries decompile APKs via apktool, inject ad-revenue SDKs or trojan code, re-sign with a self-generated key, and distribute."
+    },
+    {
+        "assertion_id":  "FACT_266",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Background Audio Eavesdropping",
+        "fact":  "Unauthorized apps exploiting microphone permissions record ambient conversations, saving compressed audio files for night upload."
+    },
+    {
+        "assertion_id":  "FACT_267",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Ransomware Screen Locker",
+        "fact":  "Mobile ransomware creates uncloseable top-layer dialogs demanding cryptocurrency payments to unlock encrypted files."
+    },
+    {
+        "assertion_id":  "FACT_268",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Google Play Protect Cloud Telemetry",
+        "fact":  "Play Protect analyzes 125 billion daily installed apps globally using machine learning to detect zero-day malicious behavior."
+    },
+    {
+        "assertion_id":  "FACT_269",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Biometric Spoofing Vulnerability",
+        "fact":  "Budget 2D camera facial unlock systems can be tricked with high-resolution printed photos; 3D structured light prevents photo spoofing."
+    },
+    {
+        "assertion_id":  "FACT_270",
+        "category":  "Mobile Security \u0026 Malware",
+        "subject":  "Certificate Pinning Protection",
+        "fact":  "Secure apps verify server SSL certificates against hardcoded public keys inside the app, preventing MITM inspection even with root."
+    },
+    {
+        "assertion_id":  "FACT_271",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Liquid Contact Indicator (LCI)",
+        "fact":  "LCIs contain bleached paper coated with water-soluble red dyes; liquid contact dissolves the mask, permanently turning the pad bright red."
+    },
+    {
+        "assertion_id":  "FACT_272",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "IP68 Ingress Protection Rating",
+        "fact":  "IP68 denotes complete dust-tight protection (6) and immersion resistance in freshwater up to 1.5 meters for 30 minutes (8)."
+    },
+    {
+        "assertion_id":  "FACT_273",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Linear Resonant Actuator (LRA)",
+        "fact":  "LRA haptic motors utilize a suspended magnetic mass driven by alternating electromagnetic current along a single axis."
+    },
+    {
+        "assertion_id":  "FACT_274",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Eccentric Rotating Mass (ERM)",
+        "fact":  "Legacy vibration motors rotate an unbalanced counterweight; they have high startup latency (50ms) compared to instantaneous LRAs (5ms)."
+    },
+    {
+        "assertion_id":  "FACT_275",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Capacitive Side Buttons",
+        "fact":  "Solid-state side buttons eliminate physical mechanical switches, using capacitive touch pads and haptic pulses to simulate button clicks."
+    },
+    {
+        "assertion_id":  "FACT_276",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Proximity Sensor Infrared Diode",
+        "fact":  "Optical proximity sensors emit 850nm/940nm pulsed IR; when human skin reflects photons back to the photodiode, the screen turns off."
+    },
+    {
+        "assertion_id":  "FACT_277",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "6-Axis Inertial Measurement Unit (IMU)",
+        "fact":  "Mobile IMUs package a 3-axis MEMS accelerometer (detecting gravity and linear motion) and 3-axis gyroscope (angular velocity)."
+    },
+    {
+        "assertion_id":  "FACT_278",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Magnetometer (Digital Compass)",
+        "fact":  "Hall-effect tri-axis magnetometers measure Earth micro-Tesla magnetic field vector to calculate orientation relative to magnetic North."
+    },
+    {
+        "assertion_id":  "FACT_279",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Barometric Pressure Sensor",
+        "fact":  "Piezoresistive silicon diaphragm barometers measure atmospheric pressure to calculate relative altitude changes down to 10 centimeters."
+    },
+    {
+        "assertion_id":  "FACT_280",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Electrolytic Corrosion Mechanics",
+        "fact":  "Moisture combined with DC voltage across PCB traces accelerates galvanic copper dissolution, forming insulating green copper carbonate."
+    },
+    {
+        "assertion_id":  "FACT_281",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Ultrasonic Cleaning for Water Damage",
+        "fact":  "Submerging water-damaged logic boards in 99.9% isopropyl alcohol inside an ultrasonic cleaner cavitates microscopic scrubbing bubbles."
+    },
+    {
+        "assertion_id":  "FACT_282",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Micro Tactile Dome Switch",
+        "fact":  "Physical volume and power keys press stainless-steel clicker domes that bridge circuit traces; metal fatigue causes buttons to stick."
+    },
+    {
+        "assertion_id":  "FACT_283",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Optical Fingerprint Prism Sensor",
+        "fact":  "Under-display optical fingerprint sensors shine high-brightness screen pixels on the finger, reflecting ridge patterns down onto a CMOS sensor."
+    },
+    {
+        "assertion_id":  "FACT_284",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "TrueDepth Dot Projector Eye Safety",
+        "fact":  "Hardware interlocks shut down the Face ID VCSEL projector within milliseconds if the glass diffractive optical element (DOE) cracks."
+    },
+    {
+        "assertion_id":  "FACT_285",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Gore-Tex Acoustic Pressure Vents",
+        "fact":  "Acoustic vents utilize waterproof expanded PTFE membranes that equalize interior barometric pressure without letting liquid enter."
+    },
+    {
+        "assertion_id":  "FACT_286",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Wireless Charging Ferrite Shielding",
+        "fact":  "A flexible sintered ferrite sheet backing the Qi wireless charging coil directs magnetic flux into the coil and shields the battery."
+    },
+    {
+        "assertion_id":  "FACT_287",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Corrosion Under BGA Solder Balls",
+        "fact":  "Water capillary action pulls moisture under BGA chips; minerals bridge 0.3mm solder balls, shorting power rails to ground."
+    },
+    {
+        "assertion_id":  "FACT_288",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "USB-C CC Pin Power Delivery Logic",
+        "fact":  "Configuration Channel (CC1/CC2) pins use pull-up/pull-down resistors (56kOhm) to detect cable orientation and charger amperage."
+    },
+    {
+        "assertion_id":  "FACT_289",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Mid-Frame Chassis Rigidity",
+        "fact":  "Chassis flex from back-pocket sitting bends the logic board, fracturing delicate microscopic solder traces connecting sandwich boards."
+    },
+    {
+        "assertion_id":  "FACT_290",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Hall Effect Sensor for Folio Covers",
+        "fact":  "Magnetic Hall-effect sensors detect small neodymium magnets embedded in flip cases, automatically sleeping the display on close."
+    },
+    {
+        "assertion_id":  "FACT_291",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Micro-Soldering BGA Reballing",
+        "fact":  "Repairing cracked chip solder connections requires desoldering the BGA chip, stencil-applying fresh 0.25mm tin-lead balls, and reflowing."
+    },
+    {
+        "assertion_id":  "FACT_292",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Ambient Temperature Sensor",
+        "fact":  "Dedicated board thermistors monitor exterior ambient temperature to adjust charging rates and battery health algorithms."
+    },
+    {
+        "assertion_id":  "FACT_293",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Color Temperature / Flicker Sensor",
+        "fact":  "Spectral sensors measure ambient lighting lux and color temperature to adjust screen TrueTone and camera exposure."
+    },
+    {
+        "assertion_id":  "FACT_294",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Drop Shock Impact Dynamics",
+        "fact":  "A 1.5-meter drop onto concrete subjects internal smartphone components to instantaneous decelerations exceeding 1,000 Gs."
+    },
+    {
+        "assertion_id":  "FACT_295",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Laser Solder Joint Micro-Cracks",
+        "fact":  "Lead-free solder (SAC305) is stiffer than legacy leaded solder, making modern phone logic boards more brittle under torsion stress."
+    },
+    {
+        "assertion_id":  "FACT_296",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Chassis Thermal Expansion Matching",
+        "fact":  "Engineers match the coefficient of thermal expansion (CTE) of glass, aluminum, and silicon to prevent display cracking under heat."
+    },
+    {
+        "assertion_id":  "FACT_297",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Water Evaporation and Salt Residue",
+        "fact":  "When tap water or seawater evaporates from a phone interior, it leaves conductive salt and calcium crystals that continue shorting boards."
+    },
+    {
+        "assertion_id":  "FACT_298",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Micro-USB vs USB-C Pin Density",
+        "fact":  "Legacy Micro-USB had 5 pins; modern USB-C packs 24 micro-pins into a reversible 8.4mm form factor, requiring tighter manufacturing tolerances."
+    },
+    {
+        "assertion_id":  "FACT_299",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "Graphene Thermal Radiators",
+        "fact":  "Monolayer graphene cooling pads applied across modern SoCs dissipate heat 4 times faster than conventional copper foils."
+    },
+    {
+        "assertion_id":  "FACT_300",
+        "category":  "Physical Hardware \u0026 Sensors",
+        "subject":  "PVD Coating on Titanium Frames",
+        "fact":  "Physical Vapor Deposition (PVD) vaporizes titanium and zirconium ions in a high-vacuum chamber to form a scratch-resistant exterior coating."
+    }
+]
